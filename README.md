@@ -13,7 +13,7 @@ Driver successfully does the following:
 5. Performs Nozzle Check from integrated printer utility
 6. Displays status in mac print monitoring
 
-Driver has integrated Printer Utility capable of all that Windows driver utility can do, but i only checked Nozzle Cleaning, because i don't want to waste my ink, try it if you want and report if cleaning and other function work on real hardware :)
+Driver has integrated Printer Utility capable of all that Windows driver utility can do, but I only checked Nozzle Test Print, because i don't want to waste my ink, try it if you want and report if cleaning and other function work on real hardware :)
 
 If you don't like it or you don't like how I wrote it - just don't use it, I don't care.
 Open issues if something doesn't work, I may fix it, maybe not.
