@@ -1,0 +1,30 @@
+#!/bin/sh
+# Read-only preflight. Installer replaces its payload without deleting printers.
+set -eu
+
+# The driver and its registered utilities are supported on the running system.
+if [ "${3:-/}" != / ]; then
+    echo 'Install this driver on the startup volume.' >&2
+    exit 1
+fi
+
+is_driver_queue() {
+    [ -f "$1" ] || return 1
+    /usr/bin/grep -Eq '^\*ModelName: "Canon (G680 Native|G600 series)"' "$1" || return 1
+    /usr/bin/grep -Fq '/Library/Printers/G680Native/filter/g680-raster"' "$1"
+}
+
+# Leave every queue untouched during preflight. Postinstall refreshes idle native queues.
+for queue_ppd in /etc/cups/ppd/*.ppd; do
+    is_driver_queue "$queue_ppd" || continue
+    queue_name=${queue_ppd##*/}
+    queue_name=${queue_name%.ppd}
+    if ! waiting=$(/usr/bin/lpstat -W not-completed -o "$queue_name"); then
+        echo "Cannot check jobs for $queue_name; driver installation was not started." >&2
+        exit 1
+    fi
+    if [ -n "$waiting" ]; then
+        echo "Finish or cancel jobs for $queue_name, then run the installer again." >&2
+        exit 1
+    fi
+done

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cmd xmlns:ivec="http://www.canon.com/ns/cmd/2008/07/common/" xmlns:vcn="http://www.canon.com/ns/cmd/2008/07/canon/">
+  <ivec:contents>
+    <ivec:operation>GetCapabilityResponse</ivec:operation>
+    <ivec:param_set servicetype="device">
+      <ivec:response>OK</ivec:response>
+      <ivec:response_detail />
+      <ivec:manufacturer>CANON</ivec:manufacturer>
+      <ivec:model>G600 series</ivec:model>
+      <ivec:serialnumber>[redacted]</ivec:serialnumber>
+      <ivec:service>print,maintenance,pli</ivec:service>
+      <ivec:product_serialnumber>[redacted]</ivec:product_serialnumber>
+      <ivec:firmver>4.021</ivec:firmver>
+      <vcn:pdr>7</vcn:pdr>
+      <vcn:hri>8</vcn:hri>
+      <ivec:function_info>
+        <vcn:remote_ui>
+          <vcn:backtoapplication />
+          <vcn:guide>
+            <vcn:item>certification</vcn:item>
+          </vcn:guide>
+          <vcn:pagelink page="maintenance">index.html?page=PAGE_UTIL</vcn:pagelink>
+          <vcn:pagelink page="ijcpcregistration">index.html?page=PAGE_IJCPC</vcn:pagelink>
+          <vcn:pagelink page="downloadcertificate">index.html?page=PAGE_CERT</vcn:pagelink>
+          <vcn:pagelink page="printerstatus">index.html?page=PAGE_INFO</vcn:pagelink>
+          <vcn:pagelink page="inkinfo_smartpc">inkinfo.html</vcn:pagelink>
+          <vcn:pagelink page="ijcpcregistration_typeB">wfchklg.cgi?page=PAGE_IJCPC&amp;namae=</vcn:pagelink>
+          <vcn:pagelink page="maintenance_typeB">wfchklg.cgi?page=PAGE_UTIL&amp;namae=</vcn:pagelink>
+          <vcn:pagelink page="printerstatus_typeB">wfchklg.cgi?page=PAGE_INFO&amp;namae=</vcn:pagelink>
+          <vcn:password_skip_wifi>typeA</vcn:password_skip_wifi>
+          <vcn:showable_webview />
+        </vcn:remote_ui>
+        <vcn:bininfo_settable />
+        <vcn:wireless_connect_button />
+      </ivec:function_info>
+      <ivec:datetime />
+      <ivec:autopoweron>ON,OFF</ivec:autopoweron>
+      <ivec:autopoweroff>
+        <ivec:mode>ON,OFF</ivec:mode>
+        <ivec:time>15,30,60,120,240</ivec:time>
+      </ivec:autopoweroff>
+      <ivec:silentmode>
+        <ivec:mode>ON,OFF,time</ivec:mode>
+        <ivec:starttime />
+        <ivec:endtime />
+      </ivec:silentmode>
+      <ivec:papergap>auto,wide</ivec:papergap>
+      <ivec:drylevel>1,2,3,4,5</ivec:drylevel>
+      <ivec:setregistration id="1">
+        <ivec:item sign="A">-5:5</ivec:item>
+        <ivec:item sign="B">-5:5</ivec:item>
+        <ivec:item sign="C">-5:5</ivec:item>
+        <ivec:item sign="D">-5:5</ivec:item>
+        <ivec:item sign="E">-5:5</ivec:item>
+        <ivec:item sign="F">-5:5</ivec:item>
+        <ivec:item sign="G">-5:5</ivec:item>
+        <ivec:item sign="H">-5:5</ivec:item>
+        <ivec:item sign="I">-5:5</ivec:item>
+        <ivec:item sign="J">-5:5</ivec:item>
+        <ivec:item sign="K">-5:5</ivec:item>
+        <ivec:item sign="L">-5:5</ivec:item>
+        <ivec:item sign="M">-5:5</ivec:item>
+        <ivec:item sign="N">-5:5</ivec:item>
+        <ivec:item sign="O">-5:5</ivec:item>
+        <ivec:item sign="P">-5:5</ivec:item>
+      </ivec:setregistration>
+      <ivec:setregistration id="2">
+        <ivec:item sign="Q">-4:4</ivec:item>
+        <ivec:item sign="R">-2:2</ivec:item>
+        <ivec:item sign="S">-2:2</ivec:item>
+        <ivec:item sign="T">-2:2</ivec:item>
+        <ivec:item sign="U">-2:2</ivec:item>
+        <ivec:item sign="V">-4:4</ivec:item>
+        <ivec:item sign="W">-2:2</ivec:item>
+        <ivec:item sign="X">-2:2</ivec:item>
+        <ivec:item sign="Y">-2:2</ivec:item>
+        <ivec:item sign="Z">-2:2</ivec:item>
+        <ivec:item sign="a">-4:4</ivec:item>
+      </ivec:setregistration>
+      <vcn:ResetCounter>
+        <vcn:type id="ink">
+          <vcn:resetink>all,BK,C,M,Y,GY,R</vcn:resetink>
+        </vcn:type>
+      </vcn:ResetCounter>
+      <ivec:ink_detect>ON,OFF</ivec:ink_detect>
+      <vcn:webservice_agreement>unknown,agree,disagree</vcn:webservice_agreement>
+      <vcn:questionnaire_state>notanswer,answer,reject</vcn:questionnaire_state>
+      <vcn:mqtt_connection>ON,OFF</vcn:mqtt_connection>
+      <vcn:host_application_id>0000:9999</vcn:host_application_id>
+      <vcn:SetConfigurationWithoutStartJob>
+        <vcn:webservice_agreement>unknown,agree,disagree</vcn:webservice_agreement>
+        <vcn:host_application_id>0000:9999</vcn:host_application_id>
+      </vcn:SetConfigurationWithoutStartJob>
+    </ivec:param_set>
+  </ivec:contents>
+</cmd>

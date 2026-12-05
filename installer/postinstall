@@ -1,0 +1,31 @@
+#!/bin/sh
+# Remove the withdrawn 0.3.37 queue adapter. Normal macOS device URIs stay intact.
+set -eu
+[ "${3:-/}" = / ] || exit 1
+/bin/launchctl bootout system/org.g680native.queue-monitor >/dev/null 2>&1 || :
+/bin/rm -f /Library/LaunchDaemons/org.g680native.queue-monitor.plist
+
+template=/Library/Printers/G680Native/G680Native.ppd
+helper="$(/usr/bin/dirname "$0")/refresh-ppd"
+work=$(/usr/bin/mktemp -d /private/tmp/g680-refresh.XXXXXXXX)
+trap '/bin/rm -rf "$work"' EXIT
+trap 'exit 1' HUP INT TERM
+
+for queue_ppd in /etc/cups/ppd/*.ppd; do
+    [ -f "$queue_ppd" ] || continue
+    /usr/bin/grep -Eq '^\*ModelName: "Canon (G680 Native|G600 series)"' "$queue_ppd" || continue
+    /usr/bin/grep -Fq '/Library/Printers/G680Native/filter/g680-raster"' "$queue_ppd" || continue
+    queue_name=${queue_ppd##*/}
+    queue_name=${queue_name%.ppd}
+    /bin/cp "$queue_ppd" "$work/original.ppd"
+    /usr/bin/perl "$helper" "$work/original.ppd" "$template" > "$work/updated.ppd"
+    /usr/bin/cmp -s "$work/original.ppd" "$work/updated.ppd" && continue
+    # A job or a preferences change may have arrived since preinstall.
+    waiting=$(/usr/bin/lpstat -W not-completed -o "$queue_name")
+    if [ -n "$waiting" ] || ! /usr/bin/cmp -s "$work/original.ppd" "$queue_ppd"; then
+        echo "Queue $queue_name is busy or has changed; finish its jobs and retry installation." >&2
+        exit 1
+    fi
+    /usr/sbin/lpadmin -p "$queue_name" -P "$work/updated.ppd"
+    echo "Refreshed native driver options for $queue_name."
+done

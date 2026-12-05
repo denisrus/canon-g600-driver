@@ -1,0 +1,1052 @@
+{
+  "papers": [
+    {
+      "key": "Photo4x6",
+      "keyword": "na_index-4x6_4x6in",
+      "label": "4 x 6 in",
+      "width": 10160,
+      "height": 15240,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        2239,
+        3411
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Photo4x6Borderless",
+      "keyword": "na_index-4x6_4x6in",
+      "label": "4 x 6 in (Borderless)",
+      "width": 10160,
+      "height": 15240,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        2532,
+        3765
+      ],
+      "borderless": true
+    },
+    {
+      "key": "Photo5x7",
+      "keyword": "na_5x7_5x7in",
+      "label": "5 x 7 in",
+      "width": 12700,
+      "height": 17780,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        2839,
+        4011
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Photo5x7Borderless",
+      "keyword": "na_5x7_5x7in",
+      "label": "5 x 7 in (Borderless)",
+      "width": 12700,
+      "height": 17780,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        3132,
+        4365
+      ],
+      "borderless": true
+    },
+    {
+      "key": "Letter",
+      "keyword": "na_letter_8.5x11in",
+      "label": "US Letter",
+      "width": 21590,
+      "height": 27940,
+      "margins": [
+        300,
+        640,
+        500,
+        630
+      ],
+      "pixels": [
+        4800,
+        6411
+      ],
+      "borderless": false
+    },
+    {
+      "key": "LetterBorderless",
+      "keyword": "na_letter_8.5x11in",
+      "label": "US Letter (Borderless)",
+      "width": 21590,
+      "height": 27940,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        5232,
+        6765
+      ],
+      "borderless": true
+    },
+    {
+      "key": "A5",
+      "keyword": "iso_a5_148x210mm",
+      "label": "A5",
+      "width": 14800,
+      "height": 21000,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        3335,
+        4771
+      ],
+      "borderless": false
+    },
+    {
+      "key": "A4",
+      "keyword": "iso_a4_210x297mm",
+      "label": "A4",
+      "width": 21000,
+      "height": 29700,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        4800,
+        6826
+      ],
+      "borderless": false
+    },
+    {
+      "key": "A4Borderless",
+      "keyword": "iso_a4_210x297mm",
+      "label": "A4 (Borderless)",
+      "width": 21000,
+      "height": 29700,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        5092,
+        7181
+      ],
+      "borderless": true
+    },
+    {
+      "key": "B5",
+      "keyword": "jis_b5_182x257mm",
+      "label": "B5 (JIS)",
+      "width": 18200,
+      "height": 25700,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        4138,
+        5881
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Hagaki",
+      "keyword": "jpn_hagaki_100x148mm",
+      "label": "Hagaki",
+      "width": 10000,
+      "height": 14800,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        2201,
+        3307
+      ],
+      "borderless": false
+    },
+    {
+      "key": "HagakiBorderless",
+      "keyword": "jpn_hagaki_100x148mm",
+      "label": "Hagaki (Borderless)",
+      "width": 10000,
+      "height": 14800,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        2494,
+        3661
+      ],
+      "borderless": true
+    },
+    {
+      "key": "L",
+      "keyword": "custom_canon_89x127mm",
+      "label": "L (89 x 127 mm)",
+      "width": 8900,
+      "height": 12700,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        1941,
+        2811
+      ],
+      "borderless": false
+    },
+    {
+      "key": "LBorderless",
+      "keyword": "custom_canon_89x127mm",
+      "label": "L (89 x 127 mm) (Borderless)",
+      "width": 8900,
+      "height": 12700,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        2234,
+        3165
+      ],
+      "borderless": true
+    },
+    {
+      "key": "TwoL",
+      "keyword": "custom_canon_127x178mm",
+      "label": "2L (127 x 178 mm)",
+      "width": 12700,
+      "height": 17800,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        2839,
+        4015
+      ],
+      "borderless": false
+    },
+    {
+      "key": "TwoLBorderless",
+      "keyword": "custom_canon_127x178mm",
+      "label": "2L (127 x 178 mm) (Borderless)",
+      "width": 12700,
+      "height": 17800,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        3132,
+        4370
+      ],
+      "borderless": true
+    },
+    {
+      "key": "Card",
+      "keyword": "custom_canon_55x91mm",
+      "label": "Card (55 x 91 mm)",
+      "width": 5500,
+      "height": 9100,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        1138,
+        1960
+      ],
+      "borderless": false
+    },
+    {
+      "key": "CardBorderless",
+      "keyword": "custom_canon_55x91mm",
+      "label": "Card (55 x 91 mm) (Borderless)",
+      "width": 5500,
+      "height": 9100,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        1431,
+        2314
+      ],
+      "borderless": true
+    },
+    {
+      "key": "Photo8x10",
+      "keyword": "custom_canon_203x254mm",
+      "label": "8 x 10 in",
+      "width": 20320,
+      "height": 25400,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        4639,
+        5811
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Photo8x10Borderless",
+      "keyword": "custom_canon_203x254mm",
+      "label": "8 x 10 in (Borderless)",
+      "width": 20320,
+      "height": 25400,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        4932,
+        6165
+      ],
+      "borderless": true
+    },
+    {
+      "key": "Square5",
+      "keyword": "custom_canon_127x127mm",
+      "label": "Square 5 in",
+      "width": 12700,
+      "height": 12700,
+      "margins": [
+        600,
+        600,
+        600,
+        600
+      ],
+      "pixels": [
+        2716,
+        2716
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Square5Borderless",
+      "keyword": "custom_canon_127x127mm",
+      "label": "Square 5 in (Borderless)",
+      "width": 12700,
+      "height": 12700,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        3132,
+        3165
+      ],
+      "borderless": true
+    },
+    {
+      "key": "Square35",
+      "keyword": "custom_canon_89x89mm",
+      "label": "Square 3.5 in",
+      "width": 8890,
+      "height": 8890,
+      "margins": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "pixels": [
+        1866,
+        1866
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Square35Borderless",
+      "keyword": "custom_canon_89x89mm",
+      "label": "Square 3.5 in (Borderless)",
+      "width": 8890,
+      "height": 8890,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        2234,
+        2267
+      ],
+      "borderless": true
+    },
+    {
+      "key": "Legal",
+      "keyword": "na_legal_8.5x14in",
+      "label": "US Legal",
+      "width": 21590,
+      "height": 35560,
+      "margins": [
+        300,
+        640,
+        500,
+        630
+      ],
+      "pixels": [
+        4800,
+        8211
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Env10",
+      "keyword": "na_number-10_4.125x9.5in",
+      "label": "Envelope #10",
+      "width": 10478,
+      "height": 24130,
+      "margins": [
+        800,
+        340,
+        1270,
+        340
+      ],
+      "pixels": [
+        2314,
+        5211
+      ],
+      "borderless": false
+    },
+    {
+      "key": "EnvDL",
+      "keyword": "iso_dl_110x220mm",
+      "label": "Envelope DL",
+      "width": 11000,
+      "height": 22000,
+      "margins": [
+        800,
+        340,
+        1270,
+        340
+      ],
+      "pixels": [
+        2437,
+        4707
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Hagaki2",
+      "keyword": "custom_canon_200x148mm",
+      "label": "Hagaki 2",
+      "width": 20000,
+      "height": 14800,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        4563,
+        3307
+      ],
+      "borderless": false
+    },
+    {
+      "key": "A6",
+      "keyword": "iso_a6_105x148mm",
+      "label": "A6",
+      "width": 10500,
+      "height": 14800,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        2319,
+        3307
+      ],
+      "borderless": false
+    },
+    {
+      "key": "LegalIndia",
+      "keyword": "custom_canon_215x345mm",
+      "label": "Legal (India)",
+      "width": 21500,
+      "height": 34500,
+      "margins": [
+        300,
+        590,
+        500,
+        590
+      ],
+      "pixels": [
+        4800,
+        7960
+      ],
+      "borderless": false
+    },
+    {
+      "key": "BOficio",
+      "keyword": "custom_canon_216x355mm",
+      "label": "B-Oficio",
+      "width": 21600,
+      "height": 35500,
+      "margins": [
+        300,
+        640,
+        500,
+        640
+      ],
+      "pixels": [
+        4800,
+        8196
+      ],
+      "borderless": false
+    },
+    {
+      "key": "MOficio",
+      "keyword": "na_oficio_8.5x13.4in",
+      "label": "M-Oficio",
+      "width": 21590,
+      "height": 34100,
+      "margins": [
+        300,
+        640,
+        500,
+        640
+      ],
+      "pixels": [
+        4800,
+        7866
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Foolscap",
+      "keyword": "na_foolscap_8.5x13in",
+      "label": "Foolscap",
+      "width": 21590,
+      "height": 33020,
+      "margins": [
+        300,
+        640,
+        500,
+        630
+      ],
+      "pixels": [
+        4800,
+        7611
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Executive",
+      "keyword": "na_executive_7.25x10.5in",
+      "label": "Executive",
+      "width": 18415,
+      "height": 26670,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        4190,
+        6111
+      ],
+      "borderless": false
+    },
+    {
+      "key": "EnvC5",
+      "keyword": "iso_c5_162x229mm",
+      "label": "Envelope C5",
+      "width": 16200,
+      "height": 22900,
+      "margins": [
+        800,
+        560,
+        1270,
+        560
+      ],
+      "pixels": [
+        3562,
+        4920
+      ],
+      "borderless": false
+    },
+    {
+      "key": "EnvMonarch",
+      "keyword": "na_monarch_3.875x7.5in",
+      "label": "Envelope Monarch",
+      "width": 9842,
+      "height": 19050,
+      "margins": [
+        800,
+        560,
+        1270,
+        560
+      ],
+      "pixels": [
+        2059,
+        4011
+      ],
+      "borderless": false
+    },
+    {
+      "key": "EnvYou4",
+      "keyword": "jpn_you4_105x235mm",
+      "label": "Envelope Yougata 4",
+      "width": 10500,
+      "height": 23500,
+      "margins": [
+        800,
+        340,
+        1270,
+        340
+      ],
+      "pixels": [
+        2319,
+        5062
+      ],
+      "borderless": false
+    },
+    {
+      "key": "EnvYou6",
+      "keyword": "jpn_you6_98x190mm",
+      "label": "Envelope Yougata 6",
+      "width": 9800,
+      "height": 19000,
+      "margins": [
+        800,
+        340,
+        1270,
+        340
+      ],
+      "pixels": [
+        2154,
+        3999
+      ],
+      "borderless": false
+    },
+    {
+      "key": "EnvChou3",
+      "keyword": "jpn_chou3_120x235mm",
+      "label": "Envelope Nagagata 3",
+      "width": 12000,
+      "height": 23500,
+      "margins": [
+        800,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        2674,
+        5244
+      ],
+      "borderless": false
+    },
+    {
+      "key": "EnvChou4",
+      "keyword": "jpn_chou4_90x205mm",
+      "label": "Envelope Nagagata 4",
+      "width": 9000,
+      "height": 20500,
+      "margins": [
+        800,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        1965,
+        4535
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Photo7x10",
+      "keyword": "custom_canon_7x10in",
+      "label": "7 x 10 in",
+      "width": 17780,
+      "height": 25400,
+      "margins": [
+        300,
+        340,
+        500,
+        340
+      ],
+      "pixels": [
+        4039,
+        5811
+      ],
+      "borderless": false
+    },
+    {
+      "key": "Photo7x10Borderless",
+      "keyword": "custom_canon_7x10in",
+      "label": "7 x 10 in (Borderless)",
+      "width": 17780,
+      "height": 25400,
+      "margins": [
+        -200,
+        -280,
+        -500,
+        -280
+      ],
+      "pixels": [
+        4332,
+        6165
+      ],
+      "borderless": true
+    },
+    {
+      "key": "A4Art35",
+      "keyword": "custom_canon_210x297mm_blank35mm",
+      "label": "A4 (Art Paper Margin 35 mm)",
+      "width": 21000,
+      "height": 29700,
+      "margins": [
+        3500,
+        340,
+        3500,
+        340
+      ],
+      "pixels": [
+        4800,
+        5362
+      ],
+      "borderless": false
+    },
+    {
+      "key": "LetterArt35",
+      "keyword": "custom_canon_8.5x11in_blank35mm",
+      "label": "Letter (Art Paper Margin 35 mm)",
+      "width": 21590,
+      "height": 27940,
+      "margins": [
+        3500,
+        640,
+        3500,
+        630
+      ],
+      "pixels": [
+        4800,
+        4946
+      ],
+      "borderless": false
+    }
+  ],
+  "media": [
+    {
+      "key": "Plain",
+      "label": "Plain Paper",
+      "keyword": "stationery",
+      "borderless": true,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        3
+      ]
+    },
+    {
+      "key": "Photo",
+      "label": "Photo Paper",
+      "keyword": "photographic",
+      "borderless": true,
+      "quality": [
+        1,
+        2,
+        3
+      ],
+      "borderless_quality": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "GlossyII",
+      "label": "Photo Paper Plus Glossy II",
+      "keyword": "custom-media-type-canon-3",
+      "borderless": true,
+      "quality": [
+        1,
+        2,
+        3
+      ],
+      "borderless_quality": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "SemiGloss",
+      "label": "Photo Paper Plus Semi-gloss",
+      "keyword": "custom-media-type-canon-6",
+      "borderless": true,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "HighRes",
+      "label": "High Resolution Paper",
+      "keyword": "custom-media-type-canon-9",
+      "borderless": false,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "IJHagaki",
+      "label": "Ink Jet Hagaki",
+      "keyword": "custom-media-type-canon-11",
+      "borderless": true,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Hagaki",
+      "label": "Hagaki",
+      "keyword": "custom-media-type-canon-12",
+      "borderless": true,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "HagakiK",
+      "label": "Hagaki K",
+      "keyword": "custom-media-type-canon-13",
+      "borderless": true,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Glossy",
+      "label": "Glossy Photo Paper",
+      "keyword": "custom-media-type-canon-14",
+      "borderless": true,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Matte",
+      "label": "Matte Photo Paper",
+      "keyword": "custom-media-type-canon-15",
+      "borderless": true,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Luster",
+      "label": "Photo Paper Pro Luster",
+      "keyword": "custom-media-type-canon-17",
+      "borderless": true,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Envelope",
+      "label": "Envelope",
+      "keyword": "custom-media-type-canon-18",
+      "borderless": false,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "CardStock",
+      "label": "Card Stock",
+      "keyword": "custom-media-type-canon-49",
+      "borderless": true,
+      "quality": [
+        2
+      ],
+      "borderless_quality": [
+        2
+      ]
+    },
+    {
+      "key": "Greeting",
+      "label": "Inkjet Greeting Card",
+      "keyword": "custom-media-type-canon-45",
+      "borderless": true,
+      "quality": [
+        2
+      ],
+      "borderless_quality": [
+        2
+      ]
+    },
+    {
+      "key": "LightFabric",
+      "label": "Light Fabric Iron-on Transfers",
+      "keyword": "custom-media-type-canon-56",
+      "borderless": false,
+      "quality": [
+        2
+      ],
+      "borderless_quality": [
+        2
+      ]
+    },
+    {
+      "key": "DarkFabric",
+      "label": "Dark Fabric Iron-on Transfers",
+      "keyword": "custom-media-type-canon-57",
+      "borderless": false,
+      "quality": [
+        2
+      ],
+      "borderless_quality": [
+        2
+      ]
+    },
+    {
+      "key": "FineArtRough",
+      "label": "Premium Fine Art Rough",
+      "keyword": "custom-media-type-canon-54",
+      "borderless": true,
+      "quality": [
+        2
+      ],
+      "borderless_quality": [
+        2
+      ]
+    },
+    {
+      "key": "OtherPhoto",
+      "label": "Photo Paper (Other Brands)",
+      "keyword": "custom-media-type-canon-62",
+      "borderless": true,
+      "quality": [
+        2,
+        3
+      ],
+      "borderless_quality": [
+        2,
+        3
+      ]
+    }
+  ],
+  "custom_min": [
+    5500,
+    8900
+  ],
+  "custom_max": [
+    21600,
+    120000
+  ],
+  "unverified_media_labels": []
+}

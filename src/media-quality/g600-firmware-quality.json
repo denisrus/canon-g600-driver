@@ -1,0 +1,10 @@
+{
+  "source": "G600 B18D5 firmware 4.021 numeric media/colour/quality validator; docs/firmware-4.021.md",
+  "main_sha256": "4e2d5aef19caab0dc9529fcae48f4dc311554ee845b1fee63de8dc6521d77e65",
+  "media_index_offset": 7010140,
+  "numeric_matrix_offset": 7011077,
+  "media": [
+    {"key": "Photo", "firmware_media_index": 1, "levels": [1, 2, 3], "borderless_levels": [1, 2, 3]},
+    {"key": "FineArtRough", "firmware_media_index": 16, "levels": [2, 3], "borderless_levels": [2, 3], "disabled_levels": [3], "disabled_reason": "No matching firmware color-parameter record for numeric quality 3; docs/firmware-ivec-lut-selection.md"}
+  ]
+}

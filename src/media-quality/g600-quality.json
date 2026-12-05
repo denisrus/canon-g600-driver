@@ -1,0 +1,213 @@
+{
+  "source": "Canon G600 Windows MP Driver 1.03, cnm_0622.dll CPDDRV_AVAILABLEQUALITY (0x1016)",
+  "sha256": "c12811717b75a773d37b3b019a2e44b4d2a30a471340096004a0749375f538fe",
+  "media": [
+    {
+      "key": "Plain",
+      "windows_media": 1,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        3
+      ]
+    },
+    {
+      "key": "GlossyII",
+      "windows_media": 303,
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "borderless_levels": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Luster",
+      "windows_media": 315,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "SemiGloss",
+      "windows_media": 295,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Glossy",
+      "windows_media": 320,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Matte",
+      "windows_media": 284,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Photo",
+      "windows_media": 322,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "HighRes",
+      "windows_media": 263,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "IJHagaki",
+      "windows_media": 283,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Hagaki",
+      "windows_media": 262,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "HagakiK",
+      "windows_media": 307,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Envelope",
+      "windows_media": 271,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "Greeting",
+      "windows_media": 282,
+      "levels": [
+        2
+      ],
+      "borderless_levels": [
+        2
+      ]
+    },
+    {
+      "key": "CardStock",
+      "windows_media": 338,
+      "levels": [
+        2
+      ],
+      "borderless_levels": [
+        2
+      ]
+    },
+    {
+      "key": "FineArtRough",
+      "windows_media": 344,
+      "levels": [
+        2
+      ],
+      "borderless_levels": [
+        2
+      ]
+    },
+    {
+      "key": "LightFabric",
+      "windows_media": 341,
+      "levels": [
+        2
+      ],
+      "borderless_levels": [
+        2
+      ]
+    },
+    {
+      "key": "DarkFabric",
+      "windows_media": 342,
+      "levels": [
+        2
+      ],
+      "borderless_levels": [
+        2
+      ]
+    },
+    {
+      "key": "OtherPhoto",
+      "windows_media": 346,
+      "levels": [
+        2,
+        3
+      ],
+      "borderless_levels": [
+        2,
+        3
+      ]
+    }
+  ]
+}

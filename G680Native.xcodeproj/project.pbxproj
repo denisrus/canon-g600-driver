@@ -1,0 +1,1959 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		76BEB1EEC874C0B91882C25C /* Package Installer */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 62058EE18D0201AF35136887 /* Build configuration list for PBXAggregateTarget "Package Installer" */;
+			buildPhases = (
+				4FA2B10B6FDF4E0B7B9A1E56 /* ShellScript */,
+			);
+			dependencies = (
+				E572AD512E7E82CF1B159E77 /* PBXTargetDependency */,
+			);
+			name = "Package Installer";
+			productName = "Package Installer";
+		};
+		AA8903090C9A35909D3E1EFD /* G600 Series Driver */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 1C3FF9891E5C7F3B2667FCA9 /* Build configuration list for PBXAggregateTarget "G600 Series Driver" */;
+			buildPhases = (
+			);
+			dependencies = (
+				99B9ECEC83663B19E457EDEC /* PBXTargetDependency */,
+				AE27173463B4D78AAA304B17 /* PBXTargetDependency */,
+				9AD659E5872DE9EF843F1DBE /* PBXTargetDependency */,
+				A039F4131BF95259EAD6204E /* PBXTargetDependency */,
+				808C8DE8761F190682CC16C8 /* PBXTargetDependency */,
+				9D78B41BA3F5EDDDC90F821A /* PBXTargetDependency */,
+				C42157A4707783D1C9343235 /* PBXTargetDependency */,
+				735EC737014879D63548B835 /* PBXTargetDependency */,
+				F52F0BE782C97E4795AC8381 /* PBXTargetDependency */,
+			);
+			name = "G600 Series Driver";
+			productName = "G600 Series Driver";
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		04F1355A90AC23E8D8A6DD98 /* G680ColorPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = B874ADB5C738BCD2E966BB65 /* G680ColorPreview.swift */; };
+		06845DED9144F0A556BCAF7A /* PrinterConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96A44327FAA9BBEB14336C3 /* PrinterConnection.swift */; };
+		0ADF623B75C97CD7F31B8C83 /* UtilityDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B613FB0E9906C7E31A14876E /* UtilityDelegate.swift */; };
+		0B5AB09E2D4B13DA1DCD17D3 /* usb-device.c in Sources */ = {isa = PBXBuildFile; fileRef = E3C68846E01B1B928AA6A906 /* usb-device.c */; };
+		0BAEE5040F00DE9E5E11E10F /* PrinterConnection+HTTP.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBAEE00683946595B45F2A73 /* PrinterConnection+HTTP.swift */; };
+		13BD034AED3607200D392FFE /* UtilityField.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E5E9C93CC0BA014628FA6A /* UtilityField.swift */; };
+		14E39DD5DF4906CE84565123 /* UtilityCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200136AA995D92DAAE0E304D /* UtilityCard.swift */; };
+		16B7D0111E5B207CC601DC61 /* usb-io.c in Sources */ = {isa = PBXBuildFile; fileRef = 8A22917461597BB4E5C75A67 /* usb-io.c */; };
+		16C58D1C5FDFB3213BA72F9A /* UtilityQuietFields.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE68FDAF4F1BFBDB42F8E7A8 /* UtilityQuietFields.swift */; };
+		16C6093D4B74C31C06E06DFF /* pwg-writer.c in Sources */ = {isa = PBXBuildFile; fileRef = 7BB117EE9AFDCB070B6C9B3C /* pwg-writer.c */; };
+		1B5DF1C84FA9BD2AF2AFC301 /* usb-http.c in Sources */ = {isa = PBXBuildFile; fileRef = 480A2B5EF6E6679223891684 /* usb-http.c */; };
+		1CACDF5845E9116A939B9C00 /* usb-device.c in Sources */ = {isa = PBXBuildFile; fileRef = E3C68846E01B1B928AA6A906 /* usb-device.c */; };
+		1D6ACA8BA32C773C08E6017A /* PrinterQueueStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 534B0986BF97FF5389C76827 /* PrinterQueueStore.swift */; };
+		20AED469802651BFCC3EB80A /* usb-address.c in Sources */ = {isa = PBXBuildFile; fileRef = 7ADB0CDFDB637DFFAE66E581 /* usb-address.c */; };
+		22792582774AC46977E18554 /* auto-setup.c in Sources */ = {isa = PBXBuildFile; fileRef = 6F24DB631E4CC0C701DB4A70 /* auto-setup.c */; };
+		24284AF9A1E808D9EFA3ED1A /* UtilityMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE85D2090F73D39C7B157CD /* UtilityMainView.swift */; };
+		27244FE30B63FC3C92A0B40F /* G680Panel+Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51B0912CE0EF8096B9941576 /* G680Panel+Actions.swift */; };
+		27D594D1ED4091B438DA00B9 /* quartz-render.c in Sources */ = {isa = PBXBuildFile; fileRef = A9EFD4E62FD6BDF4C943C772 /* quartz-render.c */; };
+		280D8508B29D8DE958D5BBF8 /* UtilityFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F906321854C4C2EADD38E2C0 /* UtilityFieldView.swift */; };
+		2C67CFAF4F6673457AFFCEF2 /* rgb16-resample.c in Sources */ = {isa = PBXBuildFile; fileRef = 476D9E2F8373F61F73CDCDA0 /* rgb16-resample.c */; };
+		2D39B23C65F4938B1D78B51D /* usr/lib/libcups.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B871ECA5998A7FFDCC6F68D /* usr/lib/libcups.tbd */; };
+		2DCCC75A10A48B6A56B46220 /* G680FlippedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFC4BCE139A9DF381B8A0ED6 /* G680FlippedView.swift */; };
+		31FE46D3629E63D23950B30F /* job-settings.c in Sources */ = {isa = PBXBuildFile; fileRef = E0E8A9C3229CB1B7A070208A /* job-settings.c */; };
+		33015DD27B5F85F780A0565A /* G680DeviceSettings+Maintenance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2470ECA3A4DDC41693761316 /* G680DeviceSettings+Maintenance.swift */; };
+		366578DF8FFBBADC96BC7F92 /* raster-filter.c in Sources */ = {isa = PBXBuildFile; fileRef = CB6661F6346328AE5C7D1755 /* raster-filter.c */; };
+		3B6EA480BBB5680E6A764ECE /* auto-setup-main.c in Sources */ = {isa = PBXBuildFile; fileRef = 3058F7445A2113F4DBCA2632 /* auto-setup-main.c */; };
+		3CD0476D5376361D2D3EAF12 /* usb-status-supplies.c in Sources */ = {isa = PBXBuildFile; fileRef = A35C2F4C226D92E2C6C5DC1E /* usb-status-supplies.c */; };
+		3E6660BEEF16AC1E645E6772 /* job-assembly.c in Sources */ = {isa = PBXBuildFile; fileRef = B65F78F611206568C4BB0585 /* job-assembly.c */; };
+		3F2C5D26547C9A33E97E4684 /* usb-http.c in Sources */ = {isa = PBXBuildFile; fileRef = 480A2B5EF6E6679223891684 /* usb-http.c */; };
+		3F92136DEF15DD4A227D56FC /* System/Library/Frameworks/Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2CCA11459A5803EC080AFC3 /* System/Library/Frameworks/Foundation.framework */; };
+		4675F1452946DA44F6B403EB /* System/Library/Frameworks/Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 34EC8E493DE94E7AE9CD6B2A /* System/Library/Frameworks/Accelerate.framework */; };
+		47A5F581F27BE1D964823C26 /* System/Library/Frameworks/AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 33BFE1C2FDE05391A1F1E88B /* System/Library/Frameworks/AppKit.framework */; };
+		493D3045183E5E371D2F4016 /* SettingsFailure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5508FF7589937BA14F5522B8 /* SettingsFailure.swift */; };
+		4A03649500EC7464BFC33CFE /* G680Panel+Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7AF81E2D152A0EFD2AF14BB /* G680Panel+Settings.swift */; };
+		4A74DCD313F32E1B87CA820A /* USBDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 089EC41153D3F5DA1A750B77 /* USBDiscovery.swift */; };
+		4DAE0B46712506EE6FC9CF2C /* borderless.c in Sources */ = {isa = PBXBuildFile; fileRef = F0AFA14AA3AAB9F50FD499A1 /* borderless.c */; };
+		4E1BB0E6D287262BD33EBA56 /* usr/lib/libcups.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B871ECA5998A7FFDCC6F68D /* usr/lib/libcups.tbd */; };
+		500D638EF66EB9F9BD52D4FA /* UtilityDelegate+Alignment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A22B0BA8F90C1112F2F732 /* UtilityDelegate+Alignment.swift */; };
+		56536F04C2D3EB6C7DA68321 /* System/Library/Frameworks/AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 33BFE1C2FDE05391A1F1E88B /* System/Library/Frameworks/AppKit.framework */; };
+		566A98153862AC29539E3ABF /* ColorPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD84788E065C0C07E0EFAD5C /* ColorPanel.swift */; };
+		56E2F88FE0EE66D7B210FAC2 /* usb-status-channels.c in Sources */ = {isa = PBXBuildFile; fileRef = 718AD60F721141EF580B8573 /* usb-status-channels.c */; };
+		5894C68D39A4607DDBC27DB7 /* page-encoder.c in Sources */ = {isa = PBXBuildFile; fileRef = 5882821E867FBCA41B425E2D /* page-encoder.c */; };
+		5B3FE0360457826A2996E932 /* usb-status-device.c in Sources */ = {isa = PBXBuildFile; fileRef = A7CCDED7545647C10C740482 /* usb-status-device.c */; };
+		5E17AEAF000E6DBEA04C0F70 /* QualityPanel+Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF554C5E1C20134C1DD849EF /* QualityPanel+Media.swift */; };
+		5F58B9C0CF04DDA7B0F47636 /* usb-status-xml.c in Sources */ = {isa = PBXBuildFile; fileRef = 251DC6CABBDCB525090CA94F /* usb-status-xml.c */; };
+		61AA833B31326ED2BAC479EB /* job-delivery.c in Sources */ = {isa = PBXBuildFile; fileRef = D6EAC5971E3EF4C0CDB8B187 /* job-delivery.c */; };
+		62A930D387524D39C5518953 /* usb-address.c in Sources */ = {isa = PBXBuildFile; fileRef = 7ADB0CDFDB637DFFAE66E581 /* usb-address.c */; };
+		63BBFEBFE6D063B8FBB30309 /* PaperPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F634B71B98BBFB2B6E6416 /* PaperPanel.swift */; };
+		698A254ED4EAC29A8DF086D6 /* usr/lib/libcups.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B871ECA5998A7FFDCC6F68D /* usr/lib/libcups.tbd */; };
+		6A4AD742AE11EC07B214580E /* usr/lib/libcups.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B871ECA5998A7FFDCC6F68D /* usr/lib/libcups.tbd */; };
+		6EBC1372540E8DEF5E2664E9 /* usb-http.c in Sources */ = {isa = PBXBuildFile; fileRef = 480A2B5EF6E6679223891684 /* usb-http.c */; };
+		6F977CFD919868630DACF050 /* PagePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1928D3A347B45805744C2812 /* PagePanel.swift */; };
+		722AAFB9DCDB683E02801C95 /* G680Native.ppd in Resources */ = {isa = PBXBuildFile; fileRef = 4E29F5AC55FF29EE9A8B11E1 /* G680Native.ppd */; };
+		7623376994203E88091B14A1 /* device-address.c in Sources */ = {isa = PBXBuildFile; fileRef = C587D0C4C378FF491DFD28F3 /* device-address.c */; };
+		76798F3F9276E1A6D4947C90 /* raster-input.c in Sources */ = {isa = PBXBuildFile; fileRef = 78E26A2B10FB0046968405B4 /* raster-input.c */; };
+		77243F9BCC13903EA4B2EA2C /* usr/lib/libcups.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B871ECA5998A7FFDCC6F68D /* usr/lib/libcups.tbd */; };
+		799DFB405F029C92EE675204 /* pwg-info.c in Sources */ = {isa = PBXBuildFile; fileRef = 66FE5EB1BD2CB80200BBFAEF /* pwg-info.c */; };
+		7AA5A186345657B22D9DFEF4 /* usb-descriptors.c in Sources */ = {isa = PBXBuildFile; fileRef = 350FDDB7ADF6936E7A2AED96 /* usb-descriptors.c */; };
+		7B202F8461E1CDABCFE7AF58 /* G680PrintPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CEAF7B9F3CF23CC77C4A47C /* G680PrintPanels.swift */; };
+		7C300D558891ECCAD453D55D /* UtilityIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E26E6ADE59C3DA610DDBB4E /* UtilityIcon.swift */; };
+		7DA6838C1D4724BF69D7396A /* usb-status-job.c in Sources */ = {isa = PBXBuildFile; fileRef = B7CEB745C0B62BCFC7B809BC /* usb-status-job.c */; };
+		8059FFDE5A49AEB291A13968 /* usb-ipp.c in Sources */ = {isa = PBXBuildFile; fileRef = 32AF5E5DD816E329C40B760B /* usb-ipp.c */; };
+		814482D40927C7E3D836E28D /* device-identity.c in Sources */ = {isa = PBXBuildFile; fileRef = 5D08A12FDB856B84DB7EBC48 /* device-identity.c */; };
+		838BB17711D1C92E26A783A5 /* media-defaults.c in Sources */ = {isa = PBXBuildFile; fileRef = EBF5611836ADCBA5DD019EB0 /* media-defaults.c */; };
+		8587974A63CEE622363D3D0C /* filter-support.c in Sources */ = {isa = PBXBuildFile; fileRef = A1A0B9AEBC26B247411DADEB /* filter-support.c */; };
+		859FAB61F604B9B4688AF8EB /* usb-status-supplies.c in Sources */ = {isa = PBXBuildFile; fileRef = A35C2F4C226D92E2C6C5DC1E /* usb-status-supplies.c */; };
+		8AE6C659CDD72D91F69529A1 /* configured-ppd.c in Sources */ = {isa = PBXBuildFile; fileRef = 50B4FF4B5D071723D85242E1 /* configured-ppd.c */; };
+		8B4046832D8366F251E09EA0 /* G680Panel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC51DB27565B6194B44933B8 /* G680Panel.swift */; };
+		8B4279E977FBDED0284466DD /* PrinterConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96A44327FAA9BBEB14336C3 /* PrinterConnection.swift */; };
+		8C2318AF6D031C31AD1DFA68 /* usb-io.c in Sources */ = {isa = PBXBuildFile; fileRef = 8A22917461597BB4E5C75A67 /* usb-io.c */; };
+		8D623430543BC23CDA05AA41 /* System/Library/Frameworks/ApplicationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 75481BA3727AB9EA1FD35A7B /* System/Library/Frameworks/ApplicationServices.framework */; };
+		8DD4FB364DF46C496966831F /* usb-ipp.c in Sources */ = {isa = PBXBuildFile; fileRef = 32AF5E5DD816E329C40B760B /* usb-ipp.c */; };
+		8F33661B64E2B4B2E6BE7E3B /* printer-attributes.c in Sources */ = {isa = PBXBuildFile; fileRef = 714C59B6E3A513F7CEA85899 /* printer-attributes.c */; };
+		923D51F978304A75515A5431 /* PrinterConnection+HTTP.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBAEE00683946595B45F2A73 /* PrinterConnection+HTTP.swift */; };
+		975CEC4AFD56E3A882A682C5 /* raster-fixture.c in Sources */ = {isa = PBXBuildFile; fileRef = ACC337131F35BF8C0B3E404D /* raster-fixture.c */; };
+		99A35D4F5B280CA90ED436F1 /* SettingsCLI.swift in Sources */ = {isa = PBXBuildFile; fileRef = C195251F25F137642FDDD220 /* SettingsCLI.swift */; };
+		9E7A2560833A1115AC540280 /* PrinterIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0EB6CE9393A902D1D1A872 /* PrinterIdentity.swift */; };
+		9EBD13A57784F49422541654 /* QualityPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13144CCBFE37F3963A1EAF68 /* QualityPanel.swift */; };
+		A302F80F4ABA2C6AAC21EFB1 /* G680DeviceSettings+Maintenance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2470ECA3A4DDC41693761316 /* G680DeviceSettings+Maintenance.swift */; };
+		A45929B918527518646CB66C /* CHMPCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2D66038E944A8B56A9A54DE /* CHMPCommand.swift */; };
+		A5D05B4A696EE33DAC2147D2 /* UtilityDelegate+Preview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 379406A8AF2AB90320C59A74 /* UtilityDelegate+Preview.swift */; };
+		A8C62AB874134D830F633252 /* G680DeviceSettings+Configuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C8BEF58B2D84CC9910DDA5 /* G680DeviceSettings+Configuration.swift */; };
+		AD017492E0789405A16DFA66 /* usb-device.c in Sources */ = {isa = PBXBuildFile; fileRef = E3C68846E01B1B928AA6A906 /* usb-device.c */; };
+		AD719A3518FC50C2FDCE963F /* usr/lib/libcups.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B871ECA5998A7FFDCC6F68D /* usr/lib/libcups.tbd */; };
+		B15D488DAD2EDC056EDF3D77 /* PrinterIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0EB6CE9393A902D1D1A872 /* PrinterIdentity.swift */; };
+		B3C9AE0F1873DFD5CA872585 /* G680DeviceSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29143CEDF23D397ED273DCBE /* G680DeviceSettings.swift */; };
+		B428EFF9519CB80264A186E1 /* UtilityDelegate+Maintenance.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF32509959271B0379D18847 /* UtilityDelegate+Maintenance.swift */; };
+		B53406247035D66095F7BD4E /* System/Library/Frameworks/AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 33BFE1C2FDE05391A1F1E88B /* System/Library/Frameworks/AppKit.framework */; };
+		B73C6AE52E286170C9F58A12 /* BorderlessIllustration.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA59F3AB195F16710B58760E /* BorderlessIllustration.swift */; };
+		B98A93E7FDDDFBB4E019EF13 /* UtilityDelegate+Presentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 859D2AD2F26048C57FDF3F18 /* UtilityDelegate+Presentation.swift */; };
+		BBAB4B26BD7B5DC38D31FEB6 /* print-panels.m in Sources */ = {isa = PBXBuildFile; fileRef = 96E9CB885946E97BBB4099A3 /* print-panels.m */; };
+		BD464AFE4304C4DE5AED2725 /* usb-status-channels.c in Sources */ = {isa = PBXBuildFile; fileRef = 718AD60F721141EF580B8573 /* usb-status-channels.c */; };
+		BFDFF9FC42F5ADCF29B07580 /* PrintSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2292AB5F711C4D6472EB3CFD /* PrintSettings.swift */; };
+		C4CF7791E84EB87702F92A5A /* G680DeviceSettings+Configuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C8BEF58B2D84CC9910DDA5 /* G680DeviceSettings+Configuration.swift */; };
+		C771EF816E97CA93D952E0F0 /* usb-address.c in Sources */ = {isa = PBXBuildFile; fileRef = 7ADB0CDFDB637DFFAE66E581 /* usb-address.c */; };
+		C980F821B3B4E210B4DA4A45 /* System/Library/Frameworks/ApplicationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 75481BA3727AB9EA1FD35A7B /* System/Library/Frameworks/ApplicationServices.framework */; };
+		C9B9519D7D766661B9584609 /* UtilityDelegate+Tools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DC7A5E2C9534F9B61946A4A /* UtilityDelegate+Tools.swift */; };
+		CE7491679EA1AA715C0E6041 /* G680Panel+Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5439D8383D628E0887C04322 /* G680Panel+Controls.swift */; };
+		D0245CF56DDCA6F3DED7334A /* SettingsFailure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5508FF7589937BA14F5522B8 /* SettingsFailure.swift */; };
+		D882A9401892A847DDBB0055 /* usb-status-job.c in Sources */ = {isa = PBXBuildFile; fileRef = B7CEB745C0B62BCFC7B809BC /* usb-status-job.c */; };
+		D98071ACC252F4496B7323CE /* UtilityDelegate+Launch.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFEF2C0EECD5EC85DD061FDA /* UtilityDelegate+Launch.swift */; };
+		D9A4EAF8EFA70A2E292D095B /* supplies.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D2E2EEB3B9FB0EF5CD3C7A3 /* supplies.c */; };
+		DA6CDBD9E86470819CFFB798 /* usr/lib/libxml2.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = C4E4C139ED043EECE87BADED /* usr/lib/libxml2.tbd */; };
+		DAE805AE252B119F3ABF28D4 /* usb-ipp.c in Sources */ = {isa = PBXBuildFile; fileRef = 32AF5E5DD816E329C40B760B /* usb-ipp.c */; };
+		DD69651F16B1A6B42A44004E /* usb-descriptors.c in Sources */ = {isa = PBXBuildFile; fileRef = 350FDDB7ADF6936E7A2AED96 /* usb-descriptors.c */; };
+		DE5DD7F3258091C60AAC2F5E /* usb-status-device.c in Sources */ = {isa = PBXBuildFile; fileRef = A7CCDED7545647C10C740482 /* usb-status-device.c */; };
+		E00AA9D3967D4DCE97F74DF8 /* usb-status-xml.c in Sources */ = {isa = PBXBuildFile; fileRef = 251DC6CABBDCB525090CA94F /* usb-status-xml.c */; };
+		E112062481E5C69BF07A61D5 /* CHMPCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2D66038E944A8B56A9A54DE /* CHMPCommand.swift */; };
+		E1514FAEA77907E31D8FCA7F /* usr/lib/libcups.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B871ECA5998A7FFDCC6F68D /* usr/lib/libcups.tbd */; };
+		E622C4460760105C402307A7 /* PrinterMediaService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C322460D2F46F5253526AA84 /* PrinterMediaService.swift */; };
+		E9B7AE0907049DC89E722C66 /* paper-geometry.c in Sources */ = {isa = PBXBuildFile; fileRef = FAB508251F53D34660FBD7BB /* paper-geometry.c */; };
+		F04B5985D7F3656D23BAC1F5 /* usb-descriptors.c in Sources */ = {isa = PBXBuildFile; fileRef = 350FDDB7ADF6936E7A2AED96 /* usb-descriptors.c */; };
+		F3D9DDFA59E7642425854C6B /* PrinterSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429755985C7C5E69C2307CF7 /* PrinterSnapshot.swift */; };
+		F5183C4E0C7A643569F33D6F /* UtilityDelegate+Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFA8F23F44A94DC1BDE5ED6E /* UtilityDelegate+Settings.swift */; };
+		F60E77A6BEA687F1116A5404 /* G680DeviceSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29143CEDF23D397ED273DCBE /* G680DeviceSettings.swift */; };
+		F69101C28B225C046DB0720F /* UtilityApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E39F5CFAACCB64AC38BCA5 /* UtilityApplication.swift */; };
+		F92E41453826EA45E66FABF8 /* ivec-commands.c in Sources */ = {isa = PBXBuildFile; fileRef = F042434C35D67826AACE8A63 /* ivec-commands.c */; };
+		FD4C4E4DC4EE4454FCDF97A0 /* UtilityPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 192B57F7D20A438C983ACD5F /* UtilityPageView.swift */; };
+		FE1E201EDEE9EEB2379DEE3F /* usb-io.c in Sources */ = {isa = PBXBuildFile; fileRef = 8A22917461597BB4E5C75A67 /* usb-io.c */; };
+		FF00C6000000000000000041 /* color-preview-sample.png in Resources */ = {isa = PBXBuildFile; fileRef = FF00C6000000000000000040 /* color-preview-sample.png */; };
+		FF00C6000000000000000061 /* usb-status.c in Sources */ = {isa = PBXBuildFile; fileRef = FF00C6000000000000000063 /* usb-status.c */; };
+		FF00C6000000000000000062 /* usb-status.c in Sources */ = {isa = PBXBuildFile; fileRef = FF00C6000000000000000063 /* usb-status.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1DD23FF051CB213A9EB9732D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 778B92950C7B62976953EF17;
+			remoteInfo = "g680-raster";
+		};
+		372168C84610B2188AB88777 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BF6E1D62C4A76A81061B18C;
+			remoteInfo = G680PrintPanels;
+		};
+		39E55F409EFD44FB23FC51F5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 936E41010B87FB4BE5C09F14;
+			remoteInfo = "g680-settings";
+		};
+		46E95D5825CE913F98F5B46E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 163C91CA10BF24F732249F36;
+			remoteInfo = "G600 Series Printer Utility";
+		};
+		5652ED0E5A10C6EB333C807E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BE0BD98A272CFA5FAC89D58;
+			remoteInfo = "print-panels-test";
+		};
+		61BA0B31641C9B333F8E39C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2A1D2F9A15F245512EAB5281;
+			remoteInfo = "g680-autosetup";
+		};
+		6D8DBEF75FF382E1170CDD03 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2EF70693A6AC8C7978C37F0C;
+			remoteInfo = "pwg-info";
+		};
+		75BC8FCD30AF11BE004E34F7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA8903090C9A35909D3E1EFD;
+			remoteInfo = "G600 Series Driver";
+		};
+		767EDCD23FD9AF005DC95C1A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7ED833CC84B7B4F50A39CF18;
+			remoteInfo = "raster-fixture";
+		};
+		C6C5E9F068601CC399D56659 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BF6E1D62C4A76A81061B18C;
+			remoteInfo = G680PrintPanels;
+		};
+		E23E3A6722DB68F9F9728232 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 34D212884B9F1F1E0F71ED47;
+			remoteInfo = "g680-command";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0169CD4A4CD13D61FF945F0A /* cups_pipeline.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = cups_pipeline.py; sourceTree = "<group>"; };
+		066631A58BDB174580483193 /* usb-ipp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "usb-ipp.h"; sourceTree = "<group>"; };
+		088466B7A47B093BBED13651 /* pwg-info */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "pwg-info"; sourceTree = BUILT_PRODUCTS_DIR; };
+		089EC41153D3F5DA1A750B77 /* USBDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USBDiscovery.swift; sourceTree = "<group>"; };
+		0943284E427FEE175F02B5AA /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
+		0B871ECA5998A7FFDCC6F68D /* usr/lib/libcups.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; path = usr/lib/libcups.tbd; sourceTree = SDKROOT; };
+		0FADC371F99DF28952E585F8 /* g600-usb-configuration.inc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "g600-usb-configuration.inc"; sourceTree = "<group>"; };
+		0FB9DAB46C65A9F14FF80D11 /* paper-geometry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "paper-geometry.h"; sourceTree = "<group>"; };
+		13144CCBFE37F3963A1EAF68 /* QualityPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QualityPanel.swift; sourceTree = "<group>"; };
+		1414E068BC1938600373E9EE /* quality-settings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "quality-settings.h"; sourceTree = "<group>"; };
+		16603A1729F699386A18EE20 /* supply-levels.test */ = {isa = PBXFileReference; lastKnownFileType = text; path = "supply-levels.test"; sourceTree = "<group>"; };
+		16E39F5CFAACCB64AC38BCA5 /* UtilityApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityApplication.swift; sourceTree = "<group>"; };
+		1928D3A347B45805744C2812 /* PagePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PagePanel.swift; sourceTree = "<group>"; };
+		192B57F7D20A438C983ACD5F /* UtilityPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityPageView.swift; sourceTree = "<group>"; };
+		1A9025196EBE3B5164155004 /* usb-ipp.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-ipp.c"; sourceTree = "<group>"; };
+		1D9FEA67254F6E496845C536 /* usb-transport.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-transport.c"; sourceTree = "<group>"; };
+		1E26E6ADE59C3DA610DDBB4E /* UtilityIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityIcon.swift; sourceTree = "<group>"; };
+		200136AA995D92DAAE0E304D /* UtilityCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityCard.swift; sourceTree = "<group>"; };
+		2292AB5F711C4D6472EB3CFD /* PrintSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrintSettings.swift; sourceTree = "<group>"; };
+		2470ECA3A4DDC41693761316 /* G680DeviceSettings+Maintenance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "G680DeviceSettings+Maintenance.swift"; sourceTree = "<group>"; };
+		24F634B71B98BBFB2B6E6416 /* PaperPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaperPanel.swift; sourceTree = "<group>"; };
+		251DC6CABBDCB525090CA94F /* usb-status-xml.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-status-xml.c"; sourceTree = "<group>"; };
+		27307CA625C04B8B8F395E84 /* utility_protocol.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = utility_protocol.py; sourceTree = "<group>"; };
+		28EAE115EFBA72147A95D494 /* quartz-render.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "quartz-render.h"; sourceTree = "<group>"; };
+		29143CEDF23D397ED273DCBE /* G680DeviceSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = G680DeviceSettings.swift; sourceTree = "<group>"; };
+		29CB73B9334AE9E9BF9F2A3F /* job-settings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "job-settings.h"; sourceTree = "<group>"; };
+		2B06852899E77D09BEA70E29 /* borderless-probe.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "borderless-probe.c"; sourceTree = "<group>"; };
+		2B464D85225308B1BF3594D7 /* controls.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = controls.py; sourceTree = "<group>"; };
+		2BA190452DB8BC136043E2D6 /* borderless.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = borderless.h; sourceTree = "<group>"; };
+		2C77E479691C6E38898066D6 /* preinstall */ = {isa = PBXFileReference; lastKnownFileType = text; path = preinstall; sourceTree = "<group>"; };
+		2DDC23562CD5CBC60BE0DC01 /* System/Library/Frameworks/CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		2E3BDC7F8C940D8654A028EA /* xcode_projects.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = xcode_projects.py; sourceTree = "<group>"; };
+		2F631B30CAF233E0CE343A18 /* printer-attributes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "printer-attributes.h"; sourceTree = "<group>"; };
+		3058F7445A2113F4DBCA2632 /* auto-setup-main.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "auto-setup-main.c"; sourceTree = "<group>"; };
+		307FBF0A0F90D15AEC4F146F /* rgb16-resample.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "rgb16-resample.h"; sourceTree = "<group>"; };
+		32AF5E5DD816E329C40B760B /* usb-ipp.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-ipp.c"; sourceTree = "<group>"; };
+		33BFE1C2FDE05391A1F1E88B /* System/Library/Frameworks/AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		34EC8E493DE94E7AE9CD6B2A /* System/Library/Frameworks/Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		350FDDB7ADF6936E7A2AED96 /* usb-descriptors.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-descriptors.c"; sourceTree = "<group>"; };
+		379406A8AF2AB90320C59A74 /* UtilityDelegate+Preview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UtilityDelegate+Preview.swift"; sourceTree = "<group>"; };
+		390D511F984C1288D9D2CF21 /* generate_driver.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = generate_driver.py; sourceTree = "<group>"; };
+		390E5CC6125F63FE42A350B8 /* precision-probe.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "precision-probe.c"; sourceTree = "<group>"; };
+		3EAE5E34A3E8E60C5F63EB41 /* auto_setup.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = auto_setup.py; sourceTree = "<group>"; };
+		3F0EB6CE9393A902D1D1A872 /* PrinterIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterIdentity.swift; sourceTree = "<group>"; };
+		40FC61D903F2E115D0B91C6C /* Utility-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Utility-Bridging-Header.h"; sourceTree = "<group>"; };
+		429755985C7C5E69C2307CF7 /* PrinterSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterSnapshot.swift; sourceTree = "<group>"; };
+		4548D8F3449654958AFB65DD /* usb-status-internal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "usb-status-internal.h"; sourceTree = "<group>"; };
+		46B71B270054F1B2588E1300 /* raster-input.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "raster-input.h"; sourceTree = "<group>"; };
+		476D9E2F8373F61F73CDCDA0 /* rgb16-resample.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rgb16-resample.c"; sourceTree = "<group>"; };
+		480A2B5EF6E6679223891684 /* usb-http.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-http.c"; sourceTree = "<group>"; };
+		4839863C00B8D7FE6D2618B0 /* job-assembly.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "job-assembly.h"; sourceTree = "<group>"; };
+		4A774B4531DB4E598189107F /* g600-firmware-quality.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "g600-firmware-quality.json"; sourceTree = "<group>"; };
+		4D2E2EEB3B9FB0EF5CD3C7A3 /* supplies.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = supplies.c; sourceTree = "<group>"; };
+		4E29F5AC55FF29EE9A8B11E1 /* G680Native.ppd */ = {isa = PBXFileReference; lastKnownFileType = text; path = G680Native.ppd; sourceTree = "<group>"; };
+		4EB4DCA9DD753D1B0FA86927 /* device-configuration.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "device-configuration.xml"; sourceTree = "<group>"; };
+		4EDA453D14ABEA16C39E4FA2 /* usb.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = usb.py; sourceTree = "<group>"; };
+		4F9125B8D1B4564EC8ED36A4 /* device_settings.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = device_settings.py; sourceTree = "<group>"; };
+		50B4FF4B5D071723D85242E1 /* configured-ppd.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "configured-ppd.c"; sourceTree = "<group>"; };
+		51B0912CE0EF8096B9941576 /* G680Panel+Actions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "G680Panel+Actions.swift"; sourceTree = "<group>"; };
+		534B0986BF97FF5389C76827 /* PrinterQueueStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterQueueStore.swift; sourceTree = "<group>"; };
+		5439D8383D628E0887C04322 /* G680Panel+Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "G680Panel+Controls.swift"; sourceTree = "<group>"; };
+		5508FF7589937BA14F5522B8 /* SettingsFailure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsFailure.swift; sourceTree = "<group>"; };
+		5882821E867FBCA41B425E2D /* page-encoder.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "page-encoder.c"; sourceTree = "<group>"; };
+		5C02A7DEC7AE1498FCAB8324 /* g680-capabilities.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "g680-capabilities.h"; sourceTree = "<group>"; };
+		5D08A12FDB856B84DB7EBC48 /* device-identity.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "device-identity.c"; sourceTree = "<group>"; };
+		5FE85D2090F73D39C7B157CD /* UtilityMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityMainView.swift; sourceTree = "<group>"; };
+		65C5D932A70C61BC23FBA061 /* PrintPanels-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "PrintPanels-Info.plist"; sourceTree = "<group>"; };
+		662BC11ECA935FF021463E43 /* ivec-commands.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ivec-commands.h"; sourceTree = "<group>"; };
+		66FE5EB1BD2CB80200BBFAEF /* pwg-info.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "pwg-info.c"; sourceTree = "<group>"; };
+		67925808E240AF5EBA509604 /* network_loopback.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = network_loopback.py; sourceTree = "<group>"; };
+		6899B06EAF42AE7D67EA7383 /* make_diagnostic.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = make_diagnostic.py; sourceTree = "<group>"; };
+		6C42F4162AACADB3FEE5AFCE /* g680-settings */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "g680-settings"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F24DB631E4CC0C701DB4A70 /* auto-setup.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "auto-setup.c"; sourceTree = "<group>"; };
+		714C59B6E3A513F7CEA85899 /* printer-attributes.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "printer-attributes.c"; sourceTree = "<group>"; };
+		718AD60F721141EF580B8573 /* usb-status-channels.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-status-channels.c"; sourceTree = "<group>"; };
+		71F2194573419F1CB0F57148 /* canon-g600-capability.xml */ = {isa = PBXFileReference; lastKnownFileType = text; path = "canon-g600-capability.xml"; sourceTree = "<group>"; };
+		72DB0921D68D58D43C3BE73E /* backpressure.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = backpressure.py; sourceTree = "<group>"; };
+		74A97939B3BD82D02A1E7F15 /* borderless.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = borderless.py; sourceTree = "<group>"; };
+		75481BA3727AB9EA1FD35A7B /* System/Library/Frameworks/ApplicationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = System/Library/Frameworks/ApplicationServices.framework; sourceTree = SDKROOT; };
+		75EF7DBA848E2D2010DE76FB /* maintenance-capability.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "maintenance-capability.xml"; sourceTree = "<group>"; };
+		76A22B0BA8F90C1112F2F732 /* UtilityDelegate+Alignment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UtilityDelegate+Alignment.swift"; sourceTree = "<group>"; };
+		76DBACA1E5A8D6F63D47F55F /* precision.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = precision.py; sourceTree = "<group>"; };
+		77194566B6D09D1B7ABF9CCC /* auto-setup.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "auto-setup.h"; sourceTree = "<group>"; };
+		78BDF6FD7374F68C7878B676 /* pwg-writer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "pwg-writer.h"; sourceTree = "<group>"; };
+		78E26A2B10FB0046968405B4 /* raster-input.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "raster-input.c"; sourceTree = "<group>"; };
+		79051EA5E65D6A1E01577520 /* g600-quality.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "g600-quality.json"; sourceTree = "<group>"; };
+		79F7E8CE10432C886EA9B5F6 /* G600 Series Printer Utility.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "G600 Series Printer Utility.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A4FF7F962C7F66B27D6CDC6 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		7ADB0CDFDB637DFFAE66E581 /* usb-address.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-address.c"; sourceTree = "<group>"; };
+		7BB117EE9AFDCB070B6C9B3C /* pwg-writer.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "pwg-writer.c"; sourceTree = "<group>"; };
+		7CEAF7B9F3CF23CC77C4A47C /* G680PrintPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = G680PrintPanels.swift; sourceTree = "<group>"; };
+		7EC13CDBCFB1F5A6F58E97B1 /* version.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = version.py; sourceTree = "<group>"; };
+		846678133A914F9A37C4BE58 /* G680PrintPanels.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = G680PrintPanels.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		859D2AD2F26048C57FDF3F18 /* UtilityDelegate+Presentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UtilityDelegate+Presentation.swift"; sourceTree = "<group>"; };
+		8905F1203988DD4C0D6431FE /* G600 Series Auto Setup.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "G600 Series Auto Setup.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A22917461597BB4E5C75A67 /* usb-io.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-io.c"; sourceTree = "<group>"; };
+		8B32ACC16C60E80FE46AA386 /* build.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = build.sh; sourceTree = "<group>"; };
+		8DC7A5E2C9534F9B61946A4A /* UtilityDelegate+Tools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UtilityDelegate+Tools.swift"; sourceTree = "<group>"; };
+		8E3B01CB52B309411390905E /* profiling.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = profiling.py; sourceTree = "<group>"; };
+		90F66D8AC7FFB309C1B8D610 /* capabilities.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = capabilities.json; sourceTree = "<group>"; };
+		96B5E46E765F7F0697868085 /* package.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = package.sh; sourceTree = "<group>"; };
+		96E9CB885946E97BBB4099A3 /* print-panels.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "print-panels.m"; sourceTree = "<group>"; };
+		A16A0EFFC6BE48BB8FB15FA2 /* auto-setup-usb.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "auto-setup-usb.c"; sourceTree = "<group>"; };
+		A1A0B9AEBC26B247411DADEB /* filter-support.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "filter-support.c"; sourceTree = "<group>"; };
+		A35C2F4C226D92E2C6C5DC1E /* usb-status-supplies.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-status-supplies.c"; sourceTree = "<group>"; };
+		A620162582BBDFFA8D0C9972 /* Utility-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Utility-Info.plist"; sourceTree = "<group>"; };
+		A7CCDED7545647C10C740482 /* usb-status-device.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-status-device.c"; sourceTree = "<group>"; };
+		A9EFD4E62FD6BDF4C943C772 /* quartz-render.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "quartz-render.c"; sourceTree = "<group>"; };
+		ABCDEF001122334455667788 /* PrintPanels-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "PrintPanels-Bridging-Header.h"; sourceTree = "<group>"; };
+		ACC337131F35BF8C0B3E404D /* raster-fixture.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "raster-fixture.c"; sourceTree = "<group>"; };
+		AD84788E065C0C07E0EFAD5C /* ColorPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorPanel.swift; sourceTree = "<group>"; };
+		AFA8F23F44A94DC1BDE5ED6E /* UtilityDelegate+Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UtilityDelegate+Settings.swift"; sourceTree = "<group>"; };
+		AFE9804B2C22EB0D7EA52FAB /* test-utility.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "test-utility.sh"; sourceTree = "<group>"; };
+		B5FBC4EDF96525D1C67A4866 /* usb-connection.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "usb-connection.h"; sourceTree = "<group>"; };
+		B613FB0E9906C7E31A14876E /* UtilityDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityDelegate.swift; sourceTree = "<group>"; };
+		B655D63E226603EC5F33E9B7 /* image-adjustments.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "image-adjustments.h"; sourceTree = "<group>"; };
+		B65F78F611206568C4BB0585 /* job-assembly.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "job-assembly.c"; sourceTree = "<group>"; };
+		B7CEB745C0B62BCFC7B809BC /* usb-status-job.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-status-job.c"; sourceTree = "<group>"; };
+		B874ADB5C738BCD2E966BB65 /* G680ColorPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = G680ColorPreview.swift; sourceTree = "<group>"; };
+		BA5C673BE9B0E98FBC9615E6 /* print-option-compat.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "print-option-compat.h"; sourceTree = "<group>"; };
+		BBAEE00683946595B45F2A73 /* PrinterConnection+HTTP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PrinterConnection+HTTP.swift"; sourceTree = "<group>"; };
+		BE984407BA8FC856C6C4D0BE /* print-panels-test */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "print-panels-test"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF18953B8B1D298D956D7CF5 /* raster-fixture */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "raster-fixture"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF32509959271B0379D18847 /* UtilityDelegate+Maintenance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UtilityDelegate+Maintenance.swift"; sourceTree = "<group>"; };
+		BF63AD32915BEDA813C6F0C6 /* g680-raster */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "g680-raster"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C01E4393891B3C67336F93FF /* capability_generation.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = capability_generation.py; sourceTree = "<group>"; };
+		C195251F25F137642FDDD220 /* SettingsCLI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsCLI.swift; sourceTree = "<group>"; };
+		C1C8BEF58B2D84CC9910DDA5 /* G680DeviceSettings+Configuration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "G680DeviceSettings+Configuration.swift"; sourceTree = "<group>"; };
+		C322460D2F46F5253526AA84 /* PrinterMediaService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterMediaService.swift; sourceTree = "<group>"; };
+		C4E4C139ED043EECE87BADED /* usr/lib/libxml2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; path = usr/lib/libxml2.tbd; sourceTree = SDKROOT; };
+		C587D0C4C378FF491DFD28F3 /* device-address.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "device-address.c"; sourceTree = "<group>"; };
+		C6672B43D350DB9E274B0081 /* supplies.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = supplies.py; sourceTree = "<group>"; };
+		C7AF81E2D152A0EFD2AF14BB /* G680Panel+Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "G680Panel+Settings.swift"; sourceTree = "<group>"; };
+		CA59F3AB195F16710B58760E /* BorderlessIllustration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BorderlessIllustration.swift; sourceTree = "<group>"; };
+		CB6661F6346328AE5C7D1755 /* raster-filter.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "raster-filter.c"; sourceTree = "<group>"; };
+		CD629BC2681201FECD457309 /* AutoSetup-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "AutoSetup-Info.plist"; sourceTree = "<group>"; };
+		CF554C5E1C20134C1DD849EF /* QualityPanel+Media.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QualityPanel+Media.swift"; sourceTree = "<group>"; };
+		CFEF2C0EECD5EC85DD061FDA /* UtilityDelegate+Launch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UtilityDelegate+Launch.swift"; sourceTree = "<group>"; };
+		D1E5E9C93CC0BA014628FA6A /* UtilityField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityField.swift; sourceTree = "<group>"; };
+		D22ED85CE9425B3BDCED956C /* job-delivery.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "job-delivery.h"; sourceTree = "<group>"; };
+		D2CCA11459A5803EC080AFC3 /* System/Library/Frameworks/Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		D49AB1A662D497ED800A3897 /* g680-command */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "g680-command"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D68EE3E594FA9E4356D7D4DB /* page-encoder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "page-encoder.h"; sourceTree = "<group>"; };
+		D6EAC5971E3EF4C0CDB8B187 /* job-delivery.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "job-delivery.c"; sourceTree = "<group>"; };
+		DC51DB27565B6194B44933B8 /* G680Panel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = G680Panel.swift; sourceTree = "<group>"; };
+		DD2290466463608AA6B3738B /* filter-support.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "filter-support.h"; sourceTree = "<group>"; };
+		DD66CAAE78CA2CECC6075074 /* cups_chain.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = cups_chain.py; sourceTree = "<group>"; };
+		DFC4BCE139A9DF381B8A0ED6 /* G680FlippedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = G680FlippedView.swift; sourceTree = "<group>"; };
+		E0E8A9C3229CB1B7A070208A /* job-settings.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "job-settings.c"; sourceTree = "<group>"; };
+		E3C68846E01B1B928AA6A906 /* usb-device.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-device.c"; sourceTree = "<group>"; };
+		E96A44327FAA9BBEB14336C3 /* PrinterConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterConnection.swift; sourceTree = "<group>"; };
+		EBF5611836ADCBA5DD019EB0 /* media-defaults.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "media-defaults.c"; sourceTree = "<group>"; };
+		EF3BCE3A52C5A5A52DBF362A /* prn_inspect.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = prn_inspect.py; sourceTree = "<group>"; };
+		F042434C35D67826AACE8A63 /* ivec-commands.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "ivec-commands.c"; sourceTree = "<group>"; };
+		F0AFA14AA3AAB9F50FD499A1 /* borderless.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = borderless.c; sourceTree = "<group>"; };
+		F2D66038E944A8B56A9A54DE /* CHMPCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CHMPCommand.swift; sourceTree = "<group>"; };
+		F7F4E9F13184DC2E14D289C7 /* usb-transport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "usb-transport.h"; sourceTree = "<group>"; };
+		F8EF0AC2B971EF038FE25419 /* utility-display.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "utility-display.swift"; sourceTree = "<group>"; };
+		F906321854C4C2EADD38E2C0 /* UtilityFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityFieldView.swift; sourceTree = "<group>"; };
+		F96F8F64ABDC63F5B60BE7F5 /* system_ipp_supplies.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = system_ipp_supplies.py; sourceTree = "<group>"; };
+		FAB508251F53D34660FBD7BB /* paper-geometry.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "paper-geometry.c"; sourceTree = "<group>"; };
+		FE68FDAF4F1BFBDB42F8E7A8 /* UtilityQuietFields.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityQuietFields.swift; sourceTree = "<group>"; };
+		FF00C6000000000000000040 /* color-preview-sample.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "color-preview-sample.png"; sourceTree = "<group>"; };
+		FF00C6000000000000000063 /* usb-status.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "usb-status.c"; sourceTree = "<group>"; };
+		FF00C6000000000000000064 /* usb-status.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "usb-status.h"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		04B28DE9E73388DFF112889C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A4AD742AE11EC07B214580E /* usr/lib/libcups.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4ED5B06A9393E5A84EB26BF7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1514FAEA77907E31D8FCA7F /* usr/lib/libcups.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		58CA1D1E4FAE9FBA491AFEF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				47A5F581F27BE1D964823C26 /* System/Library/Frameworks/AppKit.framework in Frameworks */,
+				698A254ED4EAC29A8DF086D6 /* usr/lib/libcups.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		655CD00DD2A80A3F771E1847 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD719A3518FC50C2FDCE963F /* usr/lib/libcups.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76736BC7FCBB3601F6B5AF5C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E1BB0E6D287262BD33EBA56 /* usr/lib/libcups.tbd in Frameworks */,
+				DA6CDBD9E86470819CFFB798 /* usr/lib/libxml2.tbd in Frameworks */,
+				4675F1452946DA44F6B403EB /* System/Library/Frameworks/Accelerate.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78937932D578A800C29D5D4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F92136DEF15DD4A227D56FC /* System/Library/Frameworks/Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88C48A75240D926DBC7B8241 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56536F04C2D3EB6C7DA68321 /* System/Library/Frameworks/AppKit.framework in Frameworks */,
+				C980F821B3B4E210B4DA4A45 /* System/Library/Frameworks/ApplicationServices.framework in Frameworks */,
+				77243F9BCC13903EA4B2EA2C /* usr/lib/libcups.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C2962099C25C4912E311557 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B53406247035D66095F7BD4E /* System/Library/Frameworks/AppKit.framework in Frameworks */,
+				8D623430543BC23CDA05AA41 /* System/Library/Frameworks/ApplicationServices.framework in Frameworks */,
+				2D39B23C65F4938B1D78B51D /* usr/lib/libcups.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0020D6296F726047B49257BC /* Capability Generation */ = {
+			isa = PBXGroup;
+			children = (
+				390D511F984C1288D9D2CF21 /* generate_driver.py */,
+				7EC13CDBCFB1F5A6F58E97B1 /* version.py */,
+			);
+			name = "Capability Generation";
+			sourceTree = "<group>";
+		};
+		040C5B3C879ADA9DDABA77CF /* App & Plug-in Metadata */ = {
+			isa = PBXGroup;
+			children = (
+				A620162582BBDFFA8D0C9972 /* Utility-Info.plist */,
+				65C5D932A70C61BC23FBA061 /* PrintPanels-Info.plist */,
+			);
+			name = "App & Plug-in Metadata";
+			sourceTree = "<group>";
+		};
+		08E6FA870EB0EA1E95EE9B3E /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				C195251F25F137642FDDD220 /* SettingsCLI.swift */,
+				16E39F5CFAACCB64AC38BCA5 /* UtilityApplication.swift */,
+				379406A8AF2AB90320C59A74 /* UtilityDelegate+Preview.swift */,
+				B613FB0E9906C7E31A14876E /* UtilityDelegate.swift */,
+				CFEF2C0EECD5EC85DD061FDA /* UtilityDelegate+Launch.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		18ACF2B51021DD91B4A92B8E /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				7A4FF7F962C7F66B27D6CDC6 /* .gitignore */,
+			);
+			name = Repository;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		191EED93023BE99789B86BB6 /* Fixtures & Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				ACC337131F35BF8C0B3E404D /* raster-fixture.c */,
+				66FE5EB1BD2CB80200BBFAEF /* pwg-info.c */,
+				390E5CC6125F63FE42A350B8 /* precision-probe.c */,
+				2B06852899E77D09BEA70E29 /* borderless-probe.c */,
+				9ABB6A82060C8EEA36402495 /* Utility Fixtures */,
+			);
+			name = "Fixtures & Helpers";
+			sourceTree = "<group>";
+		};
+		1C7D1CC9DFEC301B7639A784 /* Transport */ = {
+			isa = PBXGroup;
+			children = (
+				3F0EB6CE9393A902D1D1A872 /* PrinterIdentity.swift */,
+				B1D6FDF1023546F4610FC48C /* USB Control */,
+				2F631B30CAF233E0CE343A18 /* printer-attributes.h */,
+				714C59B6E3A513F7CEA85899 /* printer-attributes.c */,
+			);
+			name = Transport;
+			path = transport;
+			sourceTree = "<group>";
+		};
+		32415286BC84A7EB78759DBB /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				2292AB5F711C4D6472EB3CFD /* PrintSettings.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3C94F6141F9A2E220F9730D6 /* Printer Utility Tests */ = {
+			isa = PBXGroup;
+			children = (
+				4F9125B8D1B4564EC8ED36A4 /* device_settings.py */,
+				27307CA625C04B8B8F395E84 /* utility_protocol.py */,
+				F8EF0AC2B971EF038FE25419 /* utility-display.swift */,
+			);
+			name = "Printer Utility Tests";
+			sourceTree = "<group>";
+		};
+		3D92A141CF22EE240F8D9B22 /* Color Processing */ = {
+			isa = PBXGroup;
+			children = (
+				B655D63E226603EC5F33E9B7 /* image-adjustments.h */,
+			);
+			name = "Color Processing";
+			path = "color-processing";
+			sourceTree = "<group>";
+		};
+		48AE28693FD16FD6D38415AC /* Supplies & Transport Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A16A0EFFC6BE48BB8FB15FA2 /* auto-setup-usb.c */,
+				3EAE5E34A3E8E60C5F63EB41 /* auto_setup.py */,
+				1A9025196EBE3B5164155004 /* usb-ipp.c */,
+				1D9FEA67254F6E496845C536 /* usb-transport.c */,
+				4EDA453D14ABEA16C39E4FA2 /* usb.py */,
+				C6672B43D350DB9E274B0081 /* supplies.py */,
+				F96F8F64ABDC63F5B60BE7F5 /* system_ipp_supplies.py */,
+				16603A1729F699386A18EE20 /* supply-levels.test */,
+				67925808E240AF5EBA509604 /* network_loopback.py */,
+				72DB0921D68D58D43C3BE73E /* backpressure.py */,
+				BDDBC3E21716B207FFB9978D /* Fixtures */,
+			);
+			name = "Supplies & Transport Tests";
+			sourceTree = "<group>";
+		};
+		59FD0143B62C4E688473F5E0 /* Print Dialog */ = {
+			isa = PBXGroup;
+			children = (
+				A05C34493E3D8AD9D3EB7B87 /* Plugin */,
+				808196A706E7D2660F61FA04 /* Panels */,
+				84127E55797725F5AD1F72FF /* Views */,
+				32415286BC84A7EB78759DBB /* Settings */,
+				ABCDEF001122334455667788 /* PrintPanels-Bridging-Header.h */,
+			);
+			name = "Print Dialog";
+			path = "print-dialog";
+			sourceTree = "<group>";
+		};
+		5ED7297F01442040221D4502 /* Auto Setup */ = {
+			isa = PBXGroup;
+			children = (
+				6F24DB631E4CC0C701DB4A70 /* auto-setup.c */,
+				77194566B6D09D1B7ABF9CCC /* auto-setup.h */,
+				50B4FF4B5D071723D85242E1 /* configured-ppd.c */,
+				EBF5611836ADCBA5DD019EB0 /* media-defaults.c */,
+				5D08A12FDB856B84DB7EBC48 /* device-identity.c */,
+				C587D0C4C378FF491DFD28F3 /* device-address.c */,
+				3058F7445A2113F4DBCA2632 /* auto-setup-main.c */,
+			);
+			name = "Auto Setup";
+			path = "auto-setup";
+			sourceTree = "<group>";
+		};
+		64D92D5EAEA1AADAB3A57938 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				29143CEDF23D397ED273DCBE /* G680DeviceSettings.swift */,
+				2470ECA3A4DDC41693761316 /* G680DeviceSettings+Maintenance.swift */,
+				C1C8BEF58B2D84CC9910DDA5 /* G680DeviceSettings+Configuration.swift */,
+				F2D66038E944A8B56A9A54DE /* CHMPCommand.swift */,
+				E96A44327FAA9BBEB14336C3 /* PrinterConnection.swift */,
+				BBAEE00683946595B45F2A73 /* PrinterConnection+HTTP.swift */,
+				534B0986BF97FF5389C76827 /* PrinterQueueStore.swift */,
+				C322460D2F46F5253526AA84 /* PrinterMediaService.swift */,
+				429755985C7C5E69C2307CF7 /* PrinterSnapshot.swift */,
+				5508FF7589937BA14F5522B8 /* SettingsFailure.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		67BD5810EC8162548419905B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FF00C6000000000000000040 /* color-preview-sample.png */,
+				CD629BC2681201FECD457309 /* AutoSetup-Info.plist */,
+				040C5B3C879ADA9DDABA77CF /* App & Plug-in Metadata */,
+				EDC4F1DF5AF9DE701BCB3A21 /* Driver Capabilities */,
+			);
+			name = Resources;
+			path = resources;
+			sourceTree = "<group>";
+		};
+		6E561478C8B2EF0A22345336 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				DFD9F0E6E1947D2339D61E5D /* Printer Utility */,
+				59FD0143B62C4E688473F5E0 /* Print Dialog */,
+				CE8AD639933B1AD1E47BA8F0 /* Raster & Encoding */,
+				3D92A141CF22EE240F8D9B22 /* Color Processing */,
+				DA500D851F861B27ECF85BB5 /* Media & Quality */,
+				B7B8E780D709ED425E03D99A /* Supplies & Status */,
+				1C7D1CC9DFEC301B7639A784 /* Transport */,
+				5ED7297F01442040221D4502 /* Auto Setup */,
+			);
+			name = Sources;
+			path = src;
+			sourceTree = "<group>";
+		};
+		6F5C5A6461C1C9A030DD9188 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				200136AA995D92DAAE0E304D /* UtilityCard.swift */,
+				D1E5E9C93CC0BA014628FA6A /* UtilityField.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		70D9870886853287340FF374 /* Diagnostics */ = {
+			isa = PBXGroup;
+			children = (
+				6899B06EAF42AE7D67EA7383 /* make_diagnostic.py */,
+				EF3BCE3A52C5A5A52DBF362A /* prn_inspect.py */,
+			);
+			name = Diagnostics;
+			sourceTree = "<group>";
+		};
+		7561BFB015D8F536760CB671 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				33BFE1C2FDE05391A1F1E88B /* System/Library/Frameworks/AppKit.framework */,
+				75481BA3727AB9EA1FD35A7B /* System/Library/Frameworks/ApplicationServices.framework */,
+				0B871ECA5998A7FFDCC6F68D /* usr/lib/libcups.tbd */,
+				C4E4C139ED043EECE87BADED /* usr/lib/libxml2.tbd */,
+				34EC8E493DE94E7AE9CD6B2A /* System/Library/Frameworks/Accelerate.framework */,
+				D2CCA11459A5803EC080AFC3 /* System/Library/Frameworks/Foundation.framework */,
+				2DDC23562CD5CBC60BE0DC01 /* System/Library/Frameworks/CoreFoundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7D82A2DFFE428B73A1EABBBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F906321854C4C2EADD38E2C0 /* UtilityFieldView.swift */,
+				1E26E6ADE59C3DA610DDBB4E /* UtilityIcon.swift */,
+				5FE85D2090F73D39C7B157CD /* UtilityMainView.swift */,
+				192B57F7D20A438C983ACD5F /* UtilityPageView.swift */,
+				FE68FDAF4F1BFBDB42F8E7A8 /* UtilityQuietFields.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7FEFA489E25E19BEF8A8A2A9 /* G680Native */ = {
+			isa = PBXGroup;
+			children = (
+				D241D86DC10E2154E4F75FC8 /* Configuration */,
+				6E561478C8B2EF0A22345336 /* Sources */,
+				67BD5810EC8162548419905B /* Resources */,
+				EEFE21A1443933CA4DE017DA /* Tests */,
+				B293F2A4508E5EA7D2629486 /* Build & Packaging */,
+				7561BFB015D8F536760CB671 /* Frameworks */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+				18ACF2B51021DD91B4A92B8E /* Repository */,
+			);
+			name = G680Native;
+			sourceTree = "<group>";
+		};
+		808196A706E7D2660F61FA04 /* Panels */ = {
+			isa = PBXGroup;
+			children = (
+				51B0912CE0EF8096B9941576 /* G680Panel+Actions.swift */,
+				AD84788E065C0C07E0EFAD5C /* ColorPanel.swift */,
+				5439D8383D628E0887C04322 /* G680Panel+Controls.swift */,
+				CF554C5E1C20134C1DD849EF /* QualityPanel+Media.swift */,
+				1928D3A347B45805744C2812 /* PagePanel.swift */,
+				24F634B71B98BBFB2B6E6416 /* PaperPanel.swift */,
+				13144CCBFE37F3963A1EAF68 /* QualityPanel.swift */,
+				C7AF81E2D152A0EFD2AF14BB /* G680Panel+Settings.swift */,
+				DC51DB27565B6194B44933B8 /* G680Panel.swift */,
+			);
+			path = Panels;
+			sourceTree = "<group>";
+		};
+		84127E55797725F5AD1F72FF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B874ADB5C738BCD2E966BB65 /* G680ColorPreview.swift */,
+				CA59F3AB195F16710B58760E /* BorderlessIllustration.swift */,
+				DFC4BCE139A9DF381B8A0ED6 /* G680FlippedView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		89871D4187A8C7ACD8A063EB /* Workflows */ = {
+			isa = PBXGroup;
+			children = (
+				76A22B0BA8F90C1112F2F732 /* UtilityDelegate+Alignment.swift */,
+				BF32509959271B0379D18847 /* UtilityDelegate+Maintenance.swift */,
+				859D2AD2F26048C57FDF3F18 /* UtilityDelegate+Presentation.swift */,
+				AFA8F23F44A94DC1BDE5ED6E /* UtilityDelegate+Settings.swift */,
+				8DC7A5E2C9534F9B61946A4A /* UtilityDelegate+Tools.swift */,
+			);
+			path = Workflows;
+			sourceTree = "<group>";
+		};
+		9450E2BBAE55397825008AA4 /* Raster & Color Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0169CD4A4CD13D61FF945F0A /* cups_pipeline.py */,
+				DD66CAAE78CA2CECC6075074 /* cups_chain.py */,
+				76DBACA1E5A8D6F63D47F55F /* precision.py */,
+				74A97939B3BD82D02A1E7F15 /* borderless.py */,
+				8E3B01CB52B309411390905E /* profiling.py */,
+			);
+			name = "Raster & Color Tests";
+			sourceTree = "<group>";
+		};
+		9ABB6A82060C8EEA36402495 /* Utility Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				4EB4DCA9DD753D1B0FA86927 /* device-configuration.xml */,
+				75EF7DBA848E2D2010DE76FB /* maintenance-capability.xml */,
+			);
+			name = "Utility Fixtures";
+			path = fixtures/utility;
+			sourceTree = "<group>";
+		};
+		A05C34493E3D8AD9D3EB7B87 /* Plugin */ = {
+			isa = PBXGroup;
+			children = (
+				7CEAF7B9F3CF23CC77C4A47C /* G680PrintPanels.swift */,
+			);
+			path = Plugin;
+			sourceTree = "<group>";
+		};
+		B1D6FDF1023546F4610FC48C /* USB Control */ = {
+			isa = PBXGroup;
+			children = (
+				089EC41153D3F5DA1A750B77 /* USBDiscovery.swift */,
+				8A22917461597BB4E5C75A67 /* usb-io.c */,
+				E3C68846E01B1B928AA6A906 /* usb-device.c */,
+				350FDDB7ADF6936E7A2AED96 /* usb-descriptors.c */,
+				7ADB0CDFDB637DFFAE66E581 /* usb-address.c */,
+				480A2B5EF6E6679223891684 /* usb-http.c */,
+				32AF5E5DD816E329C40B760B /* usb-ipp.c */,
+				F7F4E9F13184DC2E14D289C7 /* usb-transport.h */,
+				B5FBC4EDF96525D1C67A4866 /* usb-connection.h */,
+				066631A58BDB174580483193 /* usb-ipp.h */,
+			);
+			name = "USB Control";
+			path = usb;
+			sourceTree = "<group>";
+		};
+		B293F2A4508E5EA7D2629486 /* Build & Packaging */ = {
+			isa = PBXGroup;
+			children = (
+				DDF4279EB3AA804AB97E35D3 /* Scripts */,
+				BD7ECA1668458379C7149C56 /* Installer */,
+			);
+			name = "Build & Packaging";
+			sourceTree = "<group>";
+		};
+		B7B8E780D709ED425E03D99A /* Supplies & Status */ = {
+			isa = PBXGroup;
+			children = (
+				4D2E2EEB3B9FB0EF5CD3C7A3 /* supplies.c */,
+				FF00C6000000000000000063 /* usb-status.c */,
+				A7CCDED7545647C10C740482 /* usb-status-device.c */,
+				B7CEB745C0B62BCFC7B809BC /* usb-status-job.c */,
+				A35C2F4C226D92E2C6C5DC1E /* usb-status-supplies.c */,
+				251DC6CABBDCB525090CA94F /* usb-status-xml.c */,
+				718AD60F721141EF580B8573 /* usb-status-channels.c */,
+				FF00C6000000000000000064 /* usb-status.h */,
+				4548D8F3449654958AFB65DD /* usb-status-internal.h */,
+			);
+			name = "Supplies & Status";
+			path = "supplies-status";
+			sourceTree = "<group>";
+		};
+		B7CBCACA841932ABDA9800CC /* Media & Quality Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C01E4393891B3C67336F93FF /* capability_generation.py */,
+				2B464D85225308B1BF3594D7 /* controls.py */,
+			);
+			name = "Media & Quality Tests";
+			sourceTree = "<group>";
+		};
+		BD7ECA1668458379C7149C56 /* Installer */ = {
+			isa = PBXGroup;
+			children = (
+				2C77E479691C6E38898066D6 /* preinstall */,
+			);
+			name = Installer;
+			path = installer;
+			sourceTree = "<group>";
+		};
+		BDDBC3E21716B207FFB9978D /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				0FADC371F99DF28952E585F8 /* g600-usb-configuration.inc */,
+			);
+			name = Fixtures;
+			path = fixtures;
+			sourceTree = "<group>";
+		};
+		CE8AD639933B1AD1E47BA8F0 /* Raster & Encoding */ = {
+			isa = PBXGroup;
+			children = (
+				CB6661F6346328AE5C7D1755 /* raster-filter.c */,
+				A9EFD4E62FD6BDF4C943C772 /* quartz-render.c */,
+				D6EAC5971E3EF4C0CDB8B187 /* job-delivery.c */,
+				B65F78F611206568C4BB0585 /* job-assembly.c */,
+				5882821E867FBCA41B425E2D /* page-encoder.c */,
+				FAB508251F53D34660FBD7BB /* paper-geometry.c */,
+				E0E8A9C3229CB1B7A070208A /* job-settings.c */,
+				F0AFA14AA3AAB9F50FD499A1 /* borderless.c */,
+				7BB117EE9AFDCB070B6C9B3C /* pwg-writer.c */,
+				476D9E2F8373F61F73CDCDA0 /* rgb16-resample.c */,
+				78E26A2B10FB0046968405B4 /* raster-input.c */,
+				F042434C35D67826AACE8A63 /* ivec-commands.c */,
+				A1A0B9AEBC26B247411DADEB /* filter-support.c */,
+				28EAE115EFBA72147A95D494 /* quartz-render.h */,
+				D22ED85CE9425B3BDCED956C /* job-delivery.h */,
+				4839863C00B8D7FE6D2618B0 /* job-assembly.h */,
+				D68EE3E594FA9E4356D7D4DB /* page-encoder.h */,
+				0FB9DAB46C65A9F14FF80D11 /* paper-geometry.h */,
+				78BDF6FD7374F68C7878B676 /* pwg-writer.h */,
+				307FBF0A0F90D15AEC4F146F /* rgb16-resample.h */,
+				46B71B270054F1B2588E1300 /* raster-input.h */,
+				DD2290466463608AA6B3738B /* filter-support.h */,
+				29CB73B9334AE9E9BF9F2A3F /* job-settings.h */,
+				2BA190452DB8BC136043E2D6 /* borderless.h */,
+				662BC11ECA935FF021463E43 /* ivec-commands.h */,
+			);
+			name = "Raster & Encoding";
+			path = "raster-encoding";
+			sourceTree = "<group>";
+		};
+		D241D86DC10E2154E4F75FC8 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				0943284E427FEE175F02B5AA /* Version.xcconfig */,
+			);
+			name = Configuration;
+			path = config;
+			sourceTree = "<group>";
+		};
+		DA500D851F861B27ECF85BB5 /* Media & Quality */ = {
+			isa = PBXGroup;
+			children = (
+				5C02A7DEC7AE1498FCAB8324 /* g680-capabilities.h */,
+				1414E068BC1938600373E9EE /* quality-settings.h */,
+				BA5C673BE9B0E98FBC9615E6 /* print-option-compat.h */,
+				79051EA5E65D6A1E01577520 /* g600-quality.json */,
+				4A774B4531DB4E598189107F /* g600-firmware-quality.json */,
+			);
+			name = "Media & Quality";
+			path = "media-quality";
+			sourceTree = "<group>";
+		};
+		DDF4279EB3AA804AB97E35D3 /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+				FC034A3DB6A1D7E86233B24B /* Build */,
+				0020D6296F726047B49257BC /* Capability Generation */,
+				70D9870886853287340FF374 /* Diagnostics */,
+			);
+			name = Scripts;
+			path = scripts;
+			sourceTree = "<group>";
+		};
+		DFD9F0E6E1947D2339D61E5D /* Printer Utility */ = {
+			isa = PBXGroup;
+			children = (
+				08E6FA870EB0EA1E95EE9B3E /* Application */,
+				6F5C5A6461C1C9A030DD9188 /* Models */,
+				7D82A2DFFE428B73A1EABBBE /* Views */,
+				64D92D5EAEA1AADAB3A57938 /* Services */,
+				89871D4187A8C7ACD8A063EB /* Workflows */,
+				40FC61D903F2E115D0B91C6C /* Utility-Bridging-Header.h */,
+			);
+			name = "Printer Utility";
+			path = "printer-utility";
+			sourceTree = "<group>";
+		};
+		ED78AD86C13AAD305398D72B /* Print Dialog Tests */ = {
+			isa = PBXGroup;
+			children = (
+				96E9CB885946E97BBB4099A3 /* print-panels.m */,
+			);
+			name = "Print Dialog Tests";
+			sourceTree = "<group>";
+		};
+		EDC4F1DF5AF9DE701BCB3A21 /* Driver Capabilities */ = {
+			isa = PBXGroup;
+			children = (
+				4E29F5AC55FF29EE9A8B11E1 /* G680Native.ppd */,
+				90F66D8AC7FFB309C1B8D610 /* capabilities.json */,
+				71F2194573419F1CB0F57148 /* canon-g600-capability.xml */,
+			);
+			name = "Driver Capabilities";
+			sourceTree = "<group>";
+		};
+		EEFE21A1443933CA4DE017DA /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				2E3BDC7F8C940D8654A028EA /* xcode_projects.py */,
+				3C94F6141F9A2E220F9730D6 /* Printer Utility Tests */,
+				ED78AD86C13AAD305398D72B /* Print Dialog Tests */,
+				9450E2BBAE55397825008AA4 /* Raster & Color Tests */,
+				B7CBCACA841932ABDA9800CC /* Media & Quality Tests */,
+				48AE28693FD16FD6D38415AC /* Supplies & Transport Tests */,
+				191EED93023BE99789B86BB6 /* Fixtures & Helpers */,
+			);
+			name = Tests;
+			path = tests;
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6C42F4162AACADB3FEE5AFCE /* g680-settings */,
+				79F7E8CE10432C886EA9B5F6 /* G600 Series Printer Utility.app */,
+				846678133A914F9A37C4BE58 /* G680PrintPanels.bundle */,
+				BF63AD32915BEDA813C6F0C6 /* g680-raster */,
+				D49AB1A662D497ED800A3897 /* g680-command */,
+				BF18953B8B1D298D956D7CF5 /* raster-fixture */,
+				088466B7A47B093BBED13651 /* pwg-info */,
+				BE984407BA8FC856C6C4D0BE /* print-panels-test */,
+				8905F1203988DD4C0D6431FE /* G600 Series Auto Setup.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FC034A3DB6A1D7E86233B24B /* Build */ = {
+			isa = PBXGroup;
+			children = (
+				8B32ACC16C60E80FE46AA386 /* build.sh */,
+				96B5E46E765F7F0697868085 /* package.sh */,
+				AFE9804B2C22EB0D7EA52FAB /* test-utility.sh */,
+			);
+			name = Build;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		163C91CA10BF24F732249F36 /* G600 Series Printer Utility */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9C86B5E8BF129DAA92981F5 /* Build configuration list for PBXNativeTarget "G600 Series Printer Utility" */;
+			buildPhases = (
+				3E5DAADE200C57DFBEA30D2C /* Sources */,
+				58CA1D1E4FAE9FBA491AFEF9 /* Frameworks */,
+				4F2824C56D0E0EDB5351B9F7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "G600 Series Printer Utility";
+			productName = "G600 Series Printer Utility";
+			productReference = 79F7E8CE10432C886EA9B5F6 /* G600 Series Printer Utility.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2A1D2F9A15F245512EAB5281 /* g680-autosetup */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF5C475012670EF28F5BE127 /* Build configuration list for PBXNativeTarget "g680-autosetup" */;
+			buildPhases = (
+				428DD566FE77E6A5829363F9 /* Sources */,
+				655CD00DD2A80A3F771E1847 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "g680-autosetup";
+			productName = "G600 Series Auto Setup";
+			productReference = 8905F1203988DD4C0D6431FE /* G600 Series Auto Setup.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2BE0BD98A272CFA5FAC89D58 /* print-panels-test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8227D0B9458608DF4BFBE3F /* Build configuration list for PBXNativeTarget "print-panels-test" */;
+			buildPhases = (
+				4D281AA4D31EED95B0F01B87 /* Sources */,
+				9C2962099C25C4912E311557 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1048955997849A2047B0C3F1 /* PBXTargetDependency */,
+			);
+			name = "print-panels-test";
+			productName = "print-panels-test";
+			productReference = BE984407BA8FC856C6C4D0BE /* print-panels-test */;
+			productType = "com.apple.product-type.tool";
+		};
+		2BF6E1D62C4A76A81061B18C /* G680PrintPanels */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6F30086B00FF54826DF99F9B /* Build configuration list for PBXNativeTarget "G680PrintPanels" */;
+			buildPhases = (
+				F50C140F0BB4A267E4590890 /* Sources */,
+				88C48A75240D926DBC7B8241 /* Frameworks */,
+				FF00C6000000000000000042 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = G680PrintPanels;
+			productName = G680PrintPanels;
+			productReference = 846678133A914F9A37C4BE58 /* G680PrintPanels.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+		2EF70693A6AC8C7978C37F0C /* pwg-info */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B822754CD537717BF3DFEF0F /* Build configuration list for PBXNativeTarget "pwg-info" */;
+			buildPhases = (
+				4A0FC7ADFF123A771F3988F0 /* Sources */,
+				04B28DE9E73388DFF112889C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "pwg-info";
+			productName = "pwg-info";
+			productReference = 088466B7A47B093BBED13651 /* pwg-info */;
+			productType = "com.apple.product-type.tool";
+		};
+		34D212884B9F1F1E0F71ED47 /* g680-command */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CABADE1D0AA00B7BA7B3CECB /* Build configuration list for PBXNativeTarget "g680-command" */;
+			buildPhases = (
+				FAF902331265640811FAB1A8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "g680-command";
+			productName = "g680-command";
+			productReference = D49AB1A662D497ED800A3897 /* g680-command */;
+			productType = "com.apple.product-type.tool";
+		};
+		778B92950C7B62976953EF17 /* g680-raster */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 59BE2E40A884CA2162F796EF /* Build configuration list for PBXNativeTarget "g680-raster" */;
+			buildPhases = (
+				4AA99D4E5EB91DFDBD892FCE /* Sources */,
+				76736BC7FCBB3601F6B5AF5C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "g680-raster";
+			productName = "g680-raster";
+			productReference = BF63AD32915BEDA813C6F0C6 /* g680-raster */;
+			productType = "com.apple.product-type.tool";
+		};
+		7ED833CC84B7B4F50A39CF18 /* raster-fixture */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07A0E2F09B5D48578CB98B08 /* Build configuration list for PBXNativeTarget "raster-fixture" */;
+			buildPhases = (
+				CD08F3134887E83783EB7362 /* Sources */,
+				4ED5B06A9393E5A84EB26BF7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "raster-fixture";
+			productName = "raster-fixture";
+			productReference = BF18953B8B1D298D956D7CF5 /* raster-fixture */;
+			productType = "com.apple.product-type.tool";
+		};
+		936E41010B87FB4BE5C09F14 /* g680-settings */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0375EFC471CBC1D3F79E19CD /* Build configuration list for PBXNativeTarget "g680-settings" */;
+			buildPhases = (
+				C70782A9AA5E41DFDABCC123 /* Sources */,
+				78937932D578A800C29D5D4A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "g680-settings";
+			productName = "g680-settings";
+			productReference = 6C42F4162AACADB3FEE5AFCE /* g680-settings */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "G680Native" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7FEFA489E25E19BEF8A8A2A9 /* G680Native */;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				936E41010B87FB4BE5C09F14 /* g680-settings */,
+				163C91CA10BF24F732249F36 /* G600 Series Printer Utility */,
+				2BF6E1D62C4A76A81061B18C /* G680PrintPanels */,
+				778B92950C7B62976953EF17 /* g680-raster */,
+				34D212884B9F1F1E0F71ED47 /* g680-command */,
+				7ED833CC84B7B4F50A39CF18 /* raster-fixture */,
+				2EF70693A6AC8C7978C37F0C /* pwg-info */,
+				2BE0BD98A272CFA5FAC89D58 /* print-panels-test */,
+				AA8903090C9A35909D3E1EFD /* G600 Series Driver */,
+				76BEB1EEC874C0B91882C25C /* Package Installer */,
+				2A1D2F9A15F245512EAB5281 /* g680-autosetup */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4F2824C56D0E0EDB5351B9F7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				722AAFB9DCDB683E02801C95 /* G680Native.ppd in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FF00C6000000000000000042 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF00C6000000000000000041 /* color-preview-sample.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4FA2B10B6FDF4E0B7B9A1E56 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\n/bin/sh \"$SRCROOT/scripts/package.sh\" \"$BUILT_PRODUCTS_DIR\" \"$MARKETING_VERSION\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3E5DAADE200C57DFBEA30D2C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E7A2560833A1115AC540280 /* PrinterIdentity.swift in Sources */,
+				4A74DCD313F32E1B87CA820A /* USBDiscovery.swift in Sources */,
+				8DD4FB364DF46C496966831F /* usb-ipp.c in Sources */,
+				6EBC1372540E8DEF5E2664E9 /* usb-http.c in Sources */,
+				16B7D0111E5B207CC601DC61 /* usb-io.c in Sources */,
+				0B5AB09E2D4B13DA1DCD17D3 /* usb-device.c in Sources */,
+				DD69651F16B1A6B42A44004E /* usb-descriptors.c in Sources */,
+				C771EF816E97CA93D952E0F0 /* usb-address.c in Sources */,
+				F69101C28B225C046DB0720F /* UtilityApplication.swift in Sources */,
+				A5D05B4A696EE33DAC2147D2 /* UtilityDelegate+Preview.swift in Sources */,
+				0ADF623B75C97CD7F31B8C83 /* UtilityDelegate.swift in Sources */,
+				D98071ACC252F4496B7323CE /* UtilityDelegate+Launch.swift in Sources */,
+				14E39DD5DF4906CE84565123 /* UtilityCard.swift in Sources */,
+				13BD034AED3607200D392FFE /* UtilityField.swift in Sources */,
+				F60E77A6BEA687F1116A5404 /* G680DeviceSettings.swift in Sources */,
+				A302F80F4ABA2C6AAC21EFB1 /* G680DeviceSettings+Maintenance.swift in Sources */,
+				C4CF7791E84EB87702F92A5A /* G680DeviceSettings+Configuration.swift in Sources */,
+				E112062481E5C69BF07A61D5 /* CHMPCommand.swift in Sources */,
+				06845DED9144F0A556BCAF7A /* PrinterConnection.swift in Sources */,
+				0BAEE5040F00DE9E5E11E10F /* PrinterConnection+HTTP.swift in Sources */,
+				1D6ACA8BA32C773C08E6017A /* PrinterQueueStore.swift in Sources */,
+				E622C4460760105C402307A7 /* PrinterMediaService.swift in Sources */,
+				F3D9DDFA59E7642425854C6B /* PrinterSnapshot.swift in Sources */,
+				493D3045183E5E371D2F4016 /* SettingsFailure.swift in Sources */,
+				280D8508B29D8DE958D5BBF8 /* UtilityFieldView.swift in Sources */,
+				7C300D558891ECCAD453D55D /* UtilityIcon.swift in Sources */,
+				24284AF9A1E808D9EFA3ED1A /* UtilityMainView.swift in Sources */,
+				FD4C4E4DC4EE4454FCDF97A0 /* UtilityPageView.swift in Sources */,
+				16C58D1C5FDFB3213BA72F9A /* UtilityQuietFields.swift in Sources */,
+				500D638EF66EB9F9BD52D4FA /* UtilityDelegate+Alignment.swift in Sources */,
+				B428EFF9519CB80264A186E1 /* UtilityDelegate+Maintenance.swift in Sources */,
+				B98A93E7FDDDFBB4E019EF13 /* UtilityDelegate+Presentation.swift in Sources */,
+				F5183C4E0C7A643569F33D6F /* UtilityDelegate+Settings.swift in Sources */,
+				C9B9519D7D766661B9584609 /* UtilityDelegate+Tools.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		428DD566FE77E6A5829363F9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22792582774AC46977E18554 /* auto-setup.c in Sources */,
+				8F33661B64E2B4B2E6BE7E3B /* printer-attributes.c in Sources */,
+				8AE6C659CDD72D91F69529A1 /* configured-ppd.c in Sources */,
+				838BB17711D1C92E26A783A5 /* media-defaults.c in Sources */,
+				814482D40927C7E3D836E28D /* device-identity.c in Sources */,
+				7623376994203E88091B14A1 /* device-address.c in Sources */,
+				3B6EA480BBB5680E6A764ECE /* auto-setup-main.c in Sources */,
+				8C2318AF6D031C31AD1DFA68 /* usb-io.c in Sources */,
+				AD017492E0789405A16DFA66 /* usb-device.c in Sources */,
+				7AA5A186345657B22D9DFEF4 /* usb-descriptors.c in Sources */,
+				62A930D387524D39C5518953 /* usb-address.c in Sources */,
+				1B5DF1C84FA9BD2AF2AFC301 /* usb-http.c in Sources */,
+				DAE805AE252B119F3ABF28D4 /* usb-ipp.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A0FC7ADFF123A771F3988F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				799DFB405F029C92EE675204 /* pwg-info.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AA99D4E5EB91DFDBD892FCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				366578DF8FFBBADC96BC7F92 /* raster-filter.c in Sources */,
+				27D594D1ED4091B438DA00B9 /* quartz-render.c in Sources */,
+				61AA833B31326ED2BAC479EB /* job-delivery.c in Sources */,
+				3E6660BEEF16AC1E645E6772 /* job-assembly.c in Sources */,
+				5894C68D39A4607DDBC27DB7 /* page-encoder.c in Sources */,
+				E9B7AE0907049DC89E722C66 /* paper-geometry.c in Sources */,
+				31FE46D3629E63D23950B30F /* job-settings.c in Sources */,
+				4DAE0B46712506EE6FC9CF2C /* borderless.c in Sources */,
+				16C6093D4B74C31C06E06DFF /* pwg-writer.c in Sources */,
+				2C67CFAF4F6673457AFFCEF2 /* rgb16-resample.c in Sources */,
+				76798F3F9276E1A6D4947C90 /* raster-input.c in Sources */,
+				F92E41453826EA45E66FABF8 /* ivec-commands.c in Sources */,
+				8587974A63CEE622363D3D0C /* filter-support.c in Sources */,
+				FF00C6000000000000000061 /* usb-status.c in Sources */,
+				DE5DD7F3258091C60AAC2F5E /* usb-status-device.c in Sources */,
+				D882A9401892A847DDBB0055 /* usb-status-job.c in Sources */,
+				3CD0476D5376361D2D3EAF12 /* usb-status-supplies.c in Sources */,
+				5F58B9C0CF04DDA7B0F47636 /* usb-status-xml.c in Sources */,
+				BD464AFE4304C4DE5AED2725 /* usb-status-channels.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D281AA4D31EED95B0F01B87 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBAB4B26BD7B5DC38D31FEB6 /* print-panels.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C70782A9AA5E41DFDABCC123 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B15D488DAD2EDC056EDF3D77 /* PrinterIdentity.swift in Sources */,
+				8059FFDE5A49AEB291A13968 /* usb-ipp.c in Sources */,
+				3F2C5D26547C9A33E97E4684 /* usb-http.c in Sources */,
+				FE1E201EDEE9EEB2379DEE3F /* usb-io.c in Sources */,
+				1CACDF5845E9116A939B9C00 /* usb-device.c in Sources */,
+				F04B5985D7F3656D23BAC1F5 /* usb-descriptors.c in Sources */,
+				20AED469802651BFCC3EB80A /* usb-address.c in Sources */,
+				99A35D4F5B280CA90ED436F1 /* SettingsCLI.swift in Sources */,
+				B3C9AE0F1873DFD5CA872585 /* G680DeviceSettings.swift in Sources */,
+				33015DD27B5F85F780A0565A /* G680DeviceSettings+Maintenance.swift in Sources */,
+				A8C62AB874134D830F633252 /* G680DeviceSettings+Configuration.swift in Sources */,
+				A45929B918527518646CB66C /* CHMPCommand.swift in Sources */,
+				8B4279E977FBDED0284466DD /* PrinterConnection.swift in Sources */,
+				923D51F978304A75515A5431 /* PrinterConnection+HTTP.swift in Sources */,
+				D0245CF56DDCA6F3DED7334A /* SettingsFailure.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD08F3134887E83783EB7362 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				975CEC4AFD56E3A882A682C5 /* raster-fixture.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F50C140F0BB4A267E4590890 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27244FE30B63FC3C92A0B40F /* G680Panel+Actions.swift in Sources */,
+				566A98153862AC29539E3ABF /* ColorPanel.swift in Sources */,
+				CE7491679EA1AA715C0E6041 /* G680Panel+Controls.swift in Sources */,
+				5E17AEAF000E6DBEA04C0F70 /* QualityPanel+Media.swift in Sources */,
+				6F977CFD919868630DACF050 /* PagePanel.swift in Sources */,
+				63BBFEBFE6D063B8FBB30309 /* PaperPanel.swift in Sources */,
+				9EBD13A57784F49422541654 /* QualityPanel.swift in Sources */,
+				4A03649500EC7464BFC33CFE /* G680Panel+Settings.swift in Sources */,
+				8B4046832D8366F251E09EA0 /* G680Panel.swift in Sources */,
+				7B202F8461E1CDABCFE7AF58 /* G680PrintPanels.swift in Sources */,
+				BFDFF9FC42F5ADCF29B07580 /* PrintSettings.swift in Sources */,
+				04F1355A90AC23E8D8A6DD98 /* G680ColorPreview.swift in Sources */,
+				B73C6AE52E286170C9F58A12 /* BorderlessIllustration.swift in Sources */,
+				2DCCC75A10A48B6A56B46220 /* G680FlippedView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAF902331265640811FAB1A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9A4EAF8EFA70A2E292D095B /* supplies.c in Sources */,
+				FF00C6000000000000000062 /* usb-status.c in Sources */,
+				5B3FE0360457826A2996E932 /* usb-status-device.c in Sources */,
+				7DA6838C1D4724BF69D7396A /* usb-status-job.c in Sources */,
+				859FAB61F604B9B4688AF8EB /* usb-status-supplies.c in Sources */,
+				E00AA9D3967D4DCE97F74DF8 /* usb-status-xml.c in Sources */,
+				56E2F88FE0EE66D7B210FAC2 /* usb-status-channels.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1048955997849A2047B0C3F1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2BF6E1D62C4A76A81061B18C /* G680PrintPanels */;
+			targetProxy = 372168C84610B2188AB88777 /* PBXContainerItemProxy */;
+		};
+		735EC737014879D63548B835 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2BE0BD98A272CFA5FAC89D58 /* print-panels-test */;
+			targetProxy = 5652ED0E5A10C6EB333C807E /* PBXContainerItemProxy */;
+		};
+		808C8DE8761F190682CC16C8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 34D212884B9F1F1E0F71ED47 /* g680-command */;
+			targetProxy = E23E3A6722DB68F9F9728232 /* PBXContainerItemProxy */;
+		};
+		99B9ECEC83663B19E457EDEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 936E41010B87FB4BE5C09F14 /* g680-settings */;
+			targetProxy = 39E55F409EFD44FB23FC51F5 /* PBXContainerItemProxy */;
+		};
+		9AD659E5872DE9EF843F1DBE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2BF6E1D62C4A76A81061B18C /* G680PrintPanels */;
+			targetProxy = C6C5E9F068601CC399D56659 /* PBXContainerItemProxy */;
+		};
+		9D78B41BA3F5EDDDC90F821A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7ED833CC84B7B4F50A39CF18 /* raster-fixture */;
+			targetProxy = 767EDCD23FD9AF005DC95C1A /* PBXContainerItemProxy */;
+		};
+		A039F4131BF95259EAD6204E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 778B92950C7B62976953EF17 /* g680-raster */;
+			targetProxy = 1DD23FF051CB213A9EB9732D /* PBXContainerItemProxy */;
+		};
+		AE27173463B4D78AAA304B17 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 163C91CA10BF24F732249F36 /* G600 Series Printer Utility */;
+			targetProxy = 46E95D5825CE913F98F5B46E /* PBXContainerItemProxy */;
+		};
+		C42157A4707783D1C9343235 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2EF70693A6AC8C7978C37F0C /* pwg-info */;
+			targetProxy = 6D8DBEF75FF382E1170CDD03 /* PBXContainerItemProxy */;
+		};
+		E572AD512E7E82CF1B159E77 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA8903090C9A35909D3E1EFD /* G600 Series Driver */;
+			targetProxy = 75BC8FCD30AF11BE004E34F7 /* PBXContainerItemProxy */;
+		};
+		F52F0BE782C97E4795AC8381 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2A1D2F9A15F245512EAB5281 /* g680-autosetup */;
+			targetProxy = 61BA0B31641C9B333F8E39C4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03989A98C00F80D6622FD1C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "$(SRCROOT)/resources/PrintPanels-Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.g680native.printpanels;
+				PRODUCT_NAME = G680PrintPanels;
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/src/print-dialog/PrintPanels-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		03DB0C7DA92AF145DCBF841C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Release;
+		};
+		0570A112B8C101B3C39BFE68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "pwg-info";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		273262D4C212AC16D73CABEA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Release;
+		};
+		3E988AE82B6F0DBCC0E17584 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ENABLE_NS_ASSERTIONS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				PRODUCT_NAME = "print-panels-test";
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Release;
+		};
+		44D92E983E714325FB57DE02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ENABLE_NS_ASSERTIONS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				PRODUCT_NAME = "print-panels-test";
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4EAC8AF621E05016F2C2873A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "g680-raster";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		4FF3CB27DE93BB3C7E470F47 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lcups",
+					"-lxml2",
+				);
+				PRODUCT_NAME = "g680-command";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		6ADAB1512D5B723D229518D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				EXECUTABLE_NAME = "g680-autosetup";
+				INFOPLIST_FILE = "$(SRCROOT)/resources/AutoSetup-Info.plist";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					IOKit,
+					"-framework",
+					CoreFoundation,
+					"-lcups",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.g680native.autosetup;
+				PRODUCT_NAME = "G600 Series Auto Setup";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		71CFF3D3EA0CD3C2D55571D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lcups",
+					"-lxml2",
+				);
+				PRODUCT_NAME = "g680-command";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		765252295CD432A0F5ABB184 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		7B386163E2D783D861F78E5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		7C0EEEFC9D611E4EE1F5BF01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "g680-raster";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		89E1FD6268CC0F221A2BE178 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0943284E427FEE175F02B5AA /* Version.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CONFIGURATION_BUILD_DIR = "$(SRCROOT)/build/Xcode/$(CONFIGURATION)";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SDKROOT)/System/Library/Frameworks/ApplicationServices.framework/Frameworks",
+				);
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/src",
+					"$(SDKROOT)/usr/include/libxml2",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-Wall",
+					"-Wextra",
+					"-Wno-unused-parameter",
+					"-Wno-unused-variable",
+					"-Wno-sign-compare",
+					"-Wno-deprecated-declarations",
+				);
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8CCEDCB67A3ED7BFF81FF387 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				EXECUTABLE_NAME = G680Utility;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "$(SRCROOT)/resources/Utility-Info.plist";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					IOKit,
+					"-framework",
+					CoreFoundation,
+					"-lcups",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.g680native.utility;
+				PRODUCT_NAME = "G600 Series Printer Utility";
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/src/printer-utility/Utility-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		8E30DE7AA1B12F6013391ACB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"G680_SETTINGS_CLI=1",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					IOKit,
+					"-framework",
+					CoreFoundation,
+					"-lcups",
+				);
+				PRODUCT_NAME = "g680-settings";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) G680_SETTINGS_CLI";
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/src/printer-utility/Utility-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		8F58267F9FD1719C96312E72 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				EXECUTABLE_NAME = "g680-autosetup";
+				INFOPLIST_FILE = "$(SRCROOT)/resources/AutoSetup-Info.plist";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					IOKit,
+					"-framework",
+					CoreFoundation,
+					"-lcups",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.g680native.autosetup;
+				PRODUCT_NAME = "G600 Series Auto Setup";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		A14946646BADE35E07C89BE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "pwg-info";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		A8B9312B57890BC06E982493 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "raster-fixture";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		CC03778F9CE7B5A1CC33EDAF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "raster-fixture";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		E6DE6C99132752C914FEF632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0943284E427FEE175F02B5AA /* Version.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CONFIGURATION_BUILD_DIR = "$(SRCROOT)/build/Xcode/$(CONFIGURATION)";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = YES;
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SDKROOT)/System/Library/Frameworks/ApplicationServices.framework/Frameworks",
+				);
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = "$(inherited)";
+				GCC_WARN_64_TO_32_BIT_CONVERSION = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/src",
+					"$(SDKROOT)/usr/include/libxml2",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-Wall",
+					"-Wextra",
+					"-Wno-unused-parameter",
+					"-Wno-unused-variable",
+					"-Wno-sign-compare",
+					"-Wno-deprecated-declarations",
+				);
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		EBB28626C73682F71F05A899 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "$(SRCROOT)/resources/PrintPanels-Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.g680native.printpanels;
+				PRODUCT_NAME = G680PrintPanels;
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/src/print-dialog/PrintPanels-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		EE396AA21F0892165D471270 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"G680_SETTINGS_CLI=1",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					IOKit,
+					"-framework",
+					CoreFoundation,
+					"-lcups",
+				);
+				PRODUCT_NAME = "g680-settings";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) G680_SETTINGS_CLI";
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/src/printer-utility/Utility-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		FCBAD9B3D45A93F12AABFE9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				EXECUTABLE_NAME = G680Utility;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "$(SRCROOT)/resources/Utility-Info.plist";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					IOKit,
+					"-framework",
+					CoreFoundation,
+					"-lcups",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.g680native.utility;
+				PRODUCT_NAME = "G600 Series Printer Utility";
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/src/printer-utility/Utility-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0375EFC471CBC1D3F79E19CD /* Build configuration list for PBXNativeTarget "g680-settings" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E30DE7AA1B12F6013391ACB /* Debug */,
+				EE396AA21F0892165D471270 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		07A0E2F09B5D48578CB98B08 /* Build configuration list for PBXNativeTarget "raster-fixture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8B9312B57890BC06E982493 /* Debug */,
+				CC03778F9CE7B5A1CC33EDAF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1C3FF9891E5C7F3B2667FCA9 /* Build configuration list for PBXAggregateTarget "G600 Series Driver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				765252295CD432A0F5ABB184 /* Debug */,
+				273262D4C212AC16D73CABEA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		59BE2E40A884CA2162F796EF /* Build configuration list for PBXNativeTarget "g680-raster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4EAC8AF621E05016F2C2873A /* Debug */,
+				7C0EEEFC9D611E4EE1F5BF01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		62058EE18D0201AF35136887 /* Build configuration list for PBXAggregateTarget "Package Installer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B386163E2D783D861F78E5F /* Debug */,
+				03DB0C7DA92AF145DCBF841C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6F30086B00FF54826DF99F9B /* Build configuration list for PBXNativeTarget "G680PrintPanels" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBB28626C73682F71F05A899 /* Debug */,
+				03989A98C00F80D6622FD1C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "G680Native" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89E1FD6268CC0F221A2BE178 /* Debug */,
+				E6DE6C99132752C914FEF632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B822754CD537717BF3DFEF0F /* Build configuration list for PBXNativeTarget "pwg-info" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0570A112B8C101B3C39BFE68 /* Debug */,
+				A14946646BADE35E07C89BE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B8227D0B9458608DF4BFBE3F /* Build configuration list for PBXNativeTarget "print-panels-test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44D92E983E714325FB57DE02 /* Debug */,
+				3E988AE82B6F0DBCC0E17584 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BF5C475012670EF28F5BE127 /* Build configuration list for PBXNativeTarget "g680-autosetup" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F58267F9FD1719C96312E72 /* Debug */,
+				6ADAB1512D5B723D229518D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CABADE1D0AA00B7BA7B3CECB /* Build configuration list for PBXNativeTarget "g680-command" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4FF3CB27DE93BB3C7E470F47 /* Debug */,
+				71CFF3D3EA0CD3C2D55571D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F9C86B5E8BF129DAA92981F5 /* Build configuration list for PBXNativeTarget "G600 Series Printer Utility" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCBAD9B3D45A93F12AABFE9A /* Debug */,
+				8CCEDCB67A3ED7BFF81FF387 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

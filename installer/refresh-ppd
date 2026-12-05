@@ -1,0 +1,81 @@
+#!/usr/bin/perl
+# Merge queue defaults and registration metadata into this driver's generated PPD.
+use strict;
+use warnings;
+
+sub lines {
+    my ($path) = @_;
+    open my $file, '<', $path or die "Cannot open $path: $!\n";
+    my @lines = <$file>;
+    close $file or die "Cannot close $path: $!\n";
+    return @lines;
+}
+
+my ($old, $new) = @ARGV;
+my @template = lines($new);
+my (%defaults, %choice, %limits, %conflict);
+my $version;
+for (@template) {
+    $defaults{$1} = $2 if /^\*Default(\w+):\s*(\S+)/;
+    $choice{$1}{$2} = 1 if /^\*(\w+) ([\w.-]+)[\/:]/;
+    $limits{$1} = [$2, $3] if /^\*ParamCustomPageSize (Width|Height): \d+ points ([\d.]+) ([\d.]+)/;
+    $conflict{$1}{$2} = 1 if /^\*UIConstraints: \*PageSize (\S+) \*MediaType (\S+)/;
+    $version = $1 if /^\*FileVersion: "([^"]+)"/;
+}
+die "Invalid native driver template: $new\n" unless defined $version && exists $defaults{PageSize};
+
+my (%saved, %metadata);
+for (lines($old)) {
+    $saved{$1} = $2 if /^\*Default(\w+):\s*(\S+)/;
+    if (/^\*(G600AutoSetupVersion|G600DeviceURI|G600ReportedModel|G600PrinterSerialNumber|G600PrinterUUID|APScannerUUID|APScannerModulePath): ("[^"\r\n]*")\s*$/) {
+        $metadata{$1} = $2;
+    } elsif (/^\*(cupsIPPSupplies|cupsSNMPSupplies|APICADriver): (True|False)\s*$/i) {
+        $metadata{$1} = $2;
+    }
+}
+
+sub custom_dimensions {
+    my ($size) = @_;
+    return unless $size =~ /^Custom\.(\d+(?:\.\d+)?)x(\d+(?:\.\d+)?)(mm|cm|in|ft|pt)?$/i;
+    my %points = (mm => 72 / 25.4, cm => 72 / 2.54, in => 72, ft => 864, pt => 1);
+    my $unit = $points{lc($3 // 'pt')};
+    my ($w, $h) = ($1 * $unit, $2 * $unit);
+    return unless $limits{Width} && $limits{Height};
+    # The generated PPD rounds its bounds to the nearest 0.001 point.
+    return if $w < $limits{Width}[0] - 0.0005 || $w > $limits{Width}[1] + 0.0005
+           || $h < $limits{Height}[0] - 0.0005 || $h > $limits{Height}[1] + 0.0005;
+    return ($w, $h);
+}
+
+my %selected = %defaults;
+for my $key (keys %defaults) {
+    next unless exists $saved{$key};
+    $selected{$key} = $saved{$key} if exists $choice{$key}{$saved{$key}};
+}
+my @custom = custom_dimensions($saved{PageSize} // '');
+$selected{PageSize} = $saved{PageSize} if @custom;
+my $size = $selected{PageSize};
+$selected{$_} = $size for qw(PageRegion ImageableArea PaperDimension);
+# Prefer the retained paper when the old paper/media pair is now unsupported.
+if ($conflict{$size}{$selected{MediaType}} || (@custom && $custom[1] > 676 * 72 / 25.4 + 0.0005)) {
+    $selected{MediaType} = $defaults{MediaType};
+}
+
+for (@template) {
+    if (/^\*Default(\w+):/ && exists $selected{$1}) {
+        print "*Default$1: $selected{$1}\n";
+    } elsif (/^\*(\w+):/ && exists $metadata{$1}) {
+        print "*$1: ", delete($metadata{$1}), "\n";
+    } elsif (/^\*(ShortNickName|NickName):/ && exists $metadata{G600ReportedModel}) {
+        my $key = $1;
+        my $model = substr($metadata{G600ReportedModel}, 1, -1);
+        my $name = $key eq 'NickName' ? "$model $version (Native)" : $model;
+        print "*$key: \"$name\"\n";
+    } else {
+        print;
+    }
+}
+for my $key (sort keys %metadata) {
+    print "*$key: $metadata{$key}\n";
+}
+close STDOUT or die "Writing refreshed PPD: $!\n";

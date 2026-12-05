@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cmd xmlns:ivec="http://www.canon.com/ns/cmd/2008/07/common/">
+  <ivec:contents>
+    <ivec:operation>GetConfigurationResponse</ivec:operation>
+    <ivec:param_set servicetype="device">
+      <ivec:response>OK</ivec:response>
+      <ivec:response_detail />
+      <ivec:datetime />
+      <ivec:autopoweron>OFF</ivec:autopoweron>
+      <ivec:autopoweroff>
+        <ivec:mode>OFF</ivec:mode>
+        <ivec:time>240</ivec:time>
+      </ivec:autopoweroff>
+      <ivec:silentmode>
+        <ivec:mode>ON</ivec:mode>
+        <ivec:starttime>2100</ivec:starttime>
+        <ivec:endtime>0700</ivec:endtime>
+      </ivec:silentmode>
+      <ivec:papergap>auto</ivec:papergap>
+      <ivec:drylevel>3</ivec:drylevel>
+      <ivec:setregistration id="1">
+        <ivec:item sign="A">0</ivec:item>
+        <ivec:item sign="B">0</ivec:item>
+        <ivec:item sign="C">0</ivec:item>
+        <ivec:item sign="D">-1</ivec:item>
+        <ivec:item sign="E">0</ivec:item>
+        <ivec:item sign="F">0</ivec:item>
+        <ivec:item sign="G">0</ivec:item>
+        <ivec:item sign="H">0</ivec:item>
+        <ivec:item sign="I">0</ivec:item>
+        <ivec:item sign="J">0</ivec:item>
+        <ivec:item sign="K">0</ivec:item>
+        <ivec:item sign="L">-1</ivec:item>
+        <ivec:item sign="M">1</ivec:item>
+        <ivec:item sign="N">0</ivec:item>
+        <ivec:item sign="O">0</ivec:item>
+        <ivec:item sign="P">0</ivec:item>
+      </ivec:setregistration>
+      <ivec:setregistration id="2">
+        <ivec:item sign="Q">0</ivec:item>
+        <ivec:item sign="R">0</ivec:item>
+        <ivec:item sign="S">0</ivec:item>
+        <ivec:item sign="T">0</ivec:item>
+        <ivec:item sign="U">0</ivec:item>
+        <ivec:item sign="V">0</ivec:item>
+        <ivec:item sign="W">0</ivec:item>
+        <ivec:item sign="X">0</ivec:item>
+        <ivec:item sign="Y">0</ivec:item>
+        <ivec:item sign="Z">0</ivec:item>
+        <ivec:item sign="a">0</ivec:item>
+      </ivec:setregistration>
+      <ivec:ink_detect>ON</ivec:ink_detect>
+    </ivec:param_set>
+  </ivec:contents>
+</cmd>

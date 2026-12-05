@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cmd xmlns:ivec="http://www.canon.com/ns/cmd/2008/07/common/">
+  <ivec:contents>
+    <ivec:operation>GetStatusResponse</ivec:operation>
+    <ivec:param_set servicetype="print">
+      <ivec:response>OK</ivec:response>
+      <ivec:response_detail />
+      <ivec:status>processing</ivec:status>
+      <ivec:status_detail />
+      <ivec:jobstatus>
+        <ivec:jobID>00000002</ivec:jobID>
+        <ivec:jobprogress>processing</ivec:jobprogress>
+      </ivec:jobstatus>
+      <ivec:current_support_code />
+      <ivec:status_detail_list />
+      <ivec:jobinfo jobID="00000002">
+        <ivec:jobprogress>processing</ivec:jobprogress>
+        <ivec:jobprogress_detail>
+          <ivec:state>printing</ivec:state>
+          <ivec:reason />
+        </ivec:jobprogress_detail>
+        <ivec:sheet_status>fed</ivec:sheet_status>
+        <ivec:complete_impression>1</ivec:complete_impression>
+        <ivec:job_description>01234567-89AB-4CDE-8123-456789ABCDEF</ivec:job_description>
+        <ivec:impression_num>2</ivec:impression_num>
+      </ivec:jobinfo>
+    </ivec:param_set>
+  </ivec:contents>
+</cmd>

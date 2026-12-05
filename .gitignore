@@ -1,0 +1,9 @@
+/build/
+*.prn
+*.PRN
+*.zip
+__pycache__/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+.idea/

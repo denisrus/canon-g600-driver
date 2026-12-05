@@ -1,0 +1,16 @@
+{
+ NAME "Read seven G680 supplies"
+ OPERATION Get-Printer-Attributes
+ GROUP operation-attributes-tag
+ ATTR charset attributes-charset utf-8
+ ATTR language attributes-natural-language en
+ ATTR uri printer-uri $uri
+ ATTR keyword requested-attributes marker-names,marker-colors,marker-types,marker-levels,marker-low-levels,marker-high-levels,marker-message
+ STATUS successful-ok
+ EXPECT marker-names COUNT 7
+ EXPECT marker-colors COUNT 7
+ EXPECT marker-types COUNT 7
+ EXPECT marker-levels OF-TYPE integer COUNT 7
+ EXPECT marker-low-levels OF-TYPE integer COUNT 7
+ EXPECT marker-high-levels OF-TYPE integer COUNT 7
+}
